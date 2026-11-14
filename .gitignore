@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+*.log
+
+# Local experiment outputs, model weights and benchmark data.
+/results/*
+!/results/README.md
+/models/*
+!/models/*/
+/models/*/*
+!/models/*/download_manifest.json
+/datasets/*
+!/datasets/*/
+/datasets/*/*
+!/datasets/*/download_manifest.json

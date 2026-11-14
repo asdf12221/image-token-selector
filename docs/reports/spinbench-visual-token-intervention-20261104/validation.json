@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "validated_at": "2026-11-04 20:55:09 CST",
+  "all_local_links_exist": true,
+  "link_count": 22,
+  "embedded_figures": 3,
+  "table_count": 17,
+  "metric_rows": 166,
+  "source_count": 32,
+  "latest_full_campaign_complete": true,
+  "docx_archive_integrity": true,
+  "artifacts": {
+    "report.md": {
+      "bytes": 26635,
+      "sha256": "4a712e14590e45688b696ce9dfc78794db88350c05729f2638a961bcefa18e39"
+    },
+    "report.docx": {
+      "bytes": 484361,
+      "sha256": "44caba65384283eece0da0f168417a968d1d201c0b75200f27dc0ca406f2c5ce"
+    },
+    "metrics.csv": {
+      "bytes": 16713,
+      "sha256": "ebaa09d6d7eaa039d725500993b072f63b65996554f96d41fce56e1fefae4b15"
+    },
+    "data_snapshot.json": {
+      "bytes": 67858,
+      "sha256": "6459c6fa47ca9cf94ad4f8704e4884ebe0abc80a446691a004e7f68458c17f1d"
+    }
+  }
+}

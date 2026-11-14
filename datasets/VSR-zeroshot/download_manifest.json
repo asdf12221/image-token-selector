@@ -1,0 +1,38 @@
+{
+  "repo_id": "cambridgeltl/vsr_zeroshot",
+  "revision": "148b3777ceef4a1bfe46377614980836db7d12f2",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "f4f3945bd7150d3e12988485c42da1f8c29c59f8",
+      "size": 2265,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "f0b6212b216ec9febf5a2f263e2c341a15b67ff1",
+      "size": 1126,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "f1da567feb3fa56e4be8005b57cffe5cf158b6c2",
+      "size": 107245,
+      "path": "dev.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "ef6a41c54859fa141c25f67de429514c4339fd7f",
+      "size": 380380,
+      "path": "test.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "9cd9f9c4469f2d3d694b81eff9aa5117e6f54dc1",
+      "size": 1114884,
+      "path": "train.jsonl"
+    }
+  ]
+}

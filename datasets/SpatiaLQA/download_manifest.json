@@ -1,0 +1,32 @@
+{
+  "repo_id": "xyc99/SpatiaLQA",
+  "revision": "7dd8e61baadf6d06a7c14fd0ae9f49331cf315e4",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "7daf487d2df53b4697604cccf3183df33f03b7b3",
+      "size": 1142,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "6c793f7f9ee6ddf60132fc6e0e756167d4baffc4",
+      "size": 1732936285,
+      "lfs": {
+        "oid": "a005b702b9411d48bbc3ee2c253b06e086f9e0e898379ac6d06b824ef9cae8f4",
+        "size": 1732936285,
+        "pointerSize": 135
+      },
+      "xetHash": "10f7314a04ec6a2a79d446920f87708e6815c4b10a3ef23c4ed6bed9ce1d0535",
+      "path": "images.zip"
+    }
+  ]
+}

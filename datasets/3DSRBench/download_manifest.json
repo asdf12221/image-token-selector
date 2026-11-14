@@ -1,0 +1,80 @@
+{
+  "repo_id": "ccvl/3DSRBench",
+  "revision": "5c90e422b68d0484d50a3ff06b3096ea7d288026",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "a281e01e3727112afe1518274056fe562bb0fd76",
+      "size": 2598,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "0db86698b8a23bbef1734009cdc49db06f6881af",
+      "size": 134906,
+      "lfs": {
+        "oid": "e304521774dacfa9ed61a07af859f9997cff9265409c9a8d03da5f89bb0a217c",
+        "size": 134906,
+        "pointerSize": 131
+      },
+      "xetHash": "22fe960f21ebba57fe9e92b90f317c692d481e89987c810b1927c778e844460d",
+      "path": "3dsrbench_v1-00000-of-00001.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f23bb8d992c784e04d82f2fc12186d5830fcc36c",
+      "size": 257267,
+      "path": "3dsrbench_v1.csv"
+    },
+    {
+      "type": "file",
+      "oid": "c519325d1f30733be41d7e353fea1b62bb28b319",
+      "size": 372037834,
+      "lfs": {
+        "oid": "a16e365dc72d8cd3bbbbbc9839bdd175d12d83fdfb40512db1ce8fedb92c8dce",
+        "size": 372037834,
+        "pointerSize": 134
+      },
+      "xetHash": "8d7bcb65eff2f74576386c251ef964bf86c1e9c56f1e1ecf37371cb1336269fb",
+      "path": "3dsrbench_v1_vlmevalkit.tsv"
+    },
+    {
+      "type": "file",
+      "oid": "30cf489487e836991da9f0465a1a98adcc267ca1",
+      "size": 843116238,
+      "lfs": {
+        "oid": "5e25853ab24d8410379773a881d5d15e5ee5d0b9ea6031902e08dbc9565ced77",
+        "size": 843116238,
+        "pointerSize": 134
+      },
+      "xetHash": "2f68cb7a6f91c9af3133d1fa223fc545d1ef631530330c2c9c5165f66f7f0d63",
+      "path": "3dsrbench_v1_vlmevalkit_circular.tsv"
+    },
+    {
+      "type": "file",
+      "oid": "2f0b4b979f65f7af097993bc4195039499d89977",
+      "size": 3765,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "300fe7557b2ddbbd26df8e9ea9b8bcea385454e1",
+      "size": 303448788,
+      "lfs": {
+        "oid": "391673d4a38d915ffe7d86eb964343937cd3f5bef7dd36374da3f36780811f8b",
+        "size": 303448788,
+        "pointerSize": 134
+      },
+      "xetHash": "8d2f3157a9ba01f9205e7a932b1477d35167094b2ca672f702bf02c743aae5a4",
+      "path": "coco_images.zip"
+    },
+    {
+      "type": "file",
+      "oid": "41fa7402a224e0c6f2518008f893ede275970a9d",
+      "size": 3119,
+      "path": "compute_3drbench_results_circular.py"
+    }
+  ]
+}

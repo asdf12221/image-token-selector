@@ -1,0 +1,32 @@
+{
+  "repo_id": "hongxingli/SpaceCast-Bench",
+  "revision": "45be662ca54fd6f89c25b1443a54825fb03d976e",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "0b55fbbc8d344a91c3fde36f6c5cb2fb3c2222f3",
+      "size": 3696,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "dbd52332be1d094f99179ddef1e19c14bf6f3396",
+      "size": 1540941886,
+      "lfs": {
+        "oid": "27541adff7aec596d0846ccb86b5d49df01366087e2dc050834946b48c426ea2",
+        "size": 1540941886,
+        "pointerSize": 135
+      },
+      "xetHash": "c59ce8f65e9065a5aeb00a37359c919c1e1ceae47f2bf37eed9bbe3194079e89",
+      "path": "data/test-00000-of-00001.parquet"
+    }
+  ]
+}

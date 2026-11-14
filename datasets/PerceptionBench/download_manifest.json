@@ -1,0 +1,110 @@
+{
+  "repo_id": "moonshotai/PerceptionBench",
+  "revision": "6ba8c3135c7675ad6a5c141536a86b9460c70960",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "7a5ff04f2b96dbe1e8dc3cd124e19433c052ea2c",
+      "size": 100,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "995fcbb5a6ee922463764390439bc0c64c5d98c2",
+      "size": 18,
+      "path": ".gitignore"
+    },
+    {
+      "type": "file",
+      "oid": "8ea11674a9283032823c765b4f55fe89daeca7f2",
+      "size": 1626804092,
+      "lfs": {
+        "oid": "f84afb46c3c150b572481ca34b351d6afb1c31b98fef0c0c46d7659333573c47",
+        "size": 1626804092,
+        "pointerSize": 135
+      },
+      "xetHash": "08e7c853106c86adc986d4946ba0dcba089511b0fca775f465b2a6667ea8a5c4",
+      "path": "PerceptionBench.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "2266511dee6be4921d5233415b9a7b5d3fc0a65e",
+      "size": 5389,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "0e60f635739993fa0a64bbd2fdaf8458ad87780a",
+      "size": 874,
+      "path": "images/arxiv_small.svg"
+    },
+    {
+      "type": "file",
+      "oid": "b72961b991a45069906f1b0095048422750b51f6",
+      "size": 1705,
+      "path": "images/code_badge.svg"
+    },
+    {
+      "type": "file",
+      "oid": "5552e5beea5f0711691cd89f63b5c9dc6e798037",
+      "size": 677,
+      "path": "images/dataset_badge.svg"
+    },
+    {
+      "type": "file",
+      "oid": "c0864355244bf3d0aea6af3404949260b015130d",
+      "size": 712880,
+      "lfs": {
+        "oid": "c97e2ea38f9968843e268c3faa823ffea077124297ab2a5d0d894a2bc346562e",
+        "size": 712880,
+        "pointerSize": 131
+      },
+      "xetHash": "c0c1d2dd818cab73abb83ce4865106b54f491e9622f7e4a24df9af9f41eab1da",
+      "path": "images/fig_distribution.png"
+    },
+    {
+      "type": "file",
+      "oid": "4c3865c6c62b1a4f5448b3f3c8dd8517c975aab1",
+      "size": 2090837,
+      "lfs": {
+        "oid": "5bd45f0fb3ce12c9a30dbdadecb8362739717873e282361333eaa5e825082166",
+        "size": 2090837,
+        "pointerSize": 132
+      },
+      "xetHash": "624d2f44fcad235e0908e867e7e7d54522ba2e5ff1b22d360ec3118fd782f65b",
+      "path": "images/fig_teaser.png"
+    },
+    {
+      "type": "file",
+      "oid": "4f46bf35718f15eed373514acb531d195f6cfe15",
+      "size": 1559,
+      "path": "images/github_small.svg"
+    },
+    {
+      "type": "file",
+      "oid": "c36b5f716f76036300ad10c423ae829a6ba14332",
+      "size": 648,
+      "path": "images/homepage_badge.svg"
+    },
+    {
+      "type": "file",
+      "oid": "410f25f97be29bb4ad8a5db173735ad96bc0570a",
+      "size": 234859,
+      "lfs": {
+        "oid": "61bc910bcb3db0995e4dbf499f5b5a883f3473c3df441963d49ecc7eaba9160d",
+        "size": 234859,
+        "pointerSize": 131
+      },
+      "xetHash": "4c29db3d2908f4938a5c13d2cecab9549210f34caa04e8932844634b589270d9",
+      "path": "images/kimi_small.png"
+    },
+    {
+      "type": "file",
+      "oid": "cb2c05ce5e984faa931c9941fcd388057b5a4a3a",
+      "size": 1266,
+      "path": "images/paper_badge.svg"
+    }
+  ]
+}

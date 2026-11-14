@@ -1,0 +1,44 @@
+{
+  "repo_id": "cyang203912/SSI-Bench",
+  "revision": "e9c027c1347999a6182f23a30e0fc65fe1af641c",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "b0471b1519961110240d6194fdeafcc6d08dbcfc",
+      "size": 2554,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "380b9e5dd044ffee70a804927874114ab6c28075",
+      "size": 4201,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "42f7b9307ccaf822572a6da2808fa2150424ae7f",
+      "size": 4470612778,
+      "lfs": {
+        "oid": "235a2ec4626713bdd0b5c62565f2d88f221f823537f10db9bfca8036443a006e",
+        "size": 4470612778,
+        "pointerSize": 135
+      },
+      "xetHash": "e445ca02c905fbfbb2946a4d5f5ea16a829b717e4a59fae92d9cb4671a8cda3f",
+      "path": "SSI_Bench.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8e7f83df9edea7b354b897632fe49b07e52f32db",
+      "size": 583310847,
+      "lfs": {
+        "oid": "e0e5948f9993d756906abd6b18997222ada5fd2bcd56d7fc530a028604433120",
+        "size": 583310847,
+        "pointerSize": 134
+      },
+      "xetHash": "fe95f0ea871149183c6542cb4e6008f2f4545dc52a002dc880496da0b3c9e0c6",
+      "path": "SSI_Bench.tsv"
+    }
+  ]
+}

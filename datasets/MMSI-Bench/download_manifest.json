@@ -1,0 +1,44 @@
+{
+  "repo_id": "RunsenXu/MMSI-Bench",
+  "revision": "ec7c92bfaf7728fcca1d61e3e224e190af309436",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "983c0b4ad72089447e18c2deca6dbd2ab782e3d5",
+      "size": 2512,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "71cc69a9677611f433e85cda73998a0c22be4483",
+      "size": 704672176,
+      "lfs": {
+        "oid": "72a9c94699ca88f3eba79f330ab28965ee537bccd7cbf563265982a6ff8b74b4",
+        "size": 704672176,
+        "pointerSize": 134
+      },
+      "xetHash": "06c543bbac305c0df3b6e10da32d50be1951104e2d2d86bf4246aa5ec2377c69",
+      "path": "MMSI_Bench.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "244b3d4f32f0fb3274652f9418f2733a6fc7213b",
+      "size": 1058571597,
+      "lfs": {
+        "oid": "5435242d20a11c0097afc1e67c4ddc6c55daa7cb5f2478240165c33e4bb07fed",
+        "size": 1058571597,
+        "pointerSize": 135
+      },
+      "xetHash": "464b957eb3056ab92b4e70b4dfb880e6cc8e9bd0a493e05770371c1cf5f89049",
+      "path": "MMSI_bench.tsv"
+    },
+    {
+      "type": "file",
+      "oid": "34134f4353e89d9ed711257dbdf70b328554fd17",
+      "size": 6319,
+      "path": "README.md"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "liaoweiduo/sae-qwen25vl7b-l{layer}-step2000",
+  "endpoint": "https://hf-mirror.com",
+  "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "checkpoints": {
+    "5": {
+      "revision": "955999a5dd65effdb4ff1924896ed55061eea5b7",
+      "sha256": "b089e5fa57454540abd65f3fe3354eeb77db667b457a46331f38b4ee72a109f2",
+      "size": 1644404288
+    },
+    "10": {
+      "revision": "6008037b93a72aa69eb8a95ee787d28137421d97",
+      "sha256": "cb583893ad5de007131ac3854fbb8c1750ac350dd33613e909fb644248a3cddd",
+      "size": 1644404296
+    },
+    "15": {
+      "revision": "76f8e852c83bf048c5614429741d5dde1a959f24",
+      "sha256": "c0ade1ade10677df246226e770307de817e05d11ff7413573854ab2ea63ca41e",
+      "size": 1644404296
+    },
+    "20": {
+      "revision": "4d11ba92afd7c0a46494e2cddf971c798e9818a6",
+      "sha256": "61d726cfec066ea0534397f90bca9167330552f4269c7320cac318a45c5ac05c",
+      "size": 1644404296
+    }
+  }
+}

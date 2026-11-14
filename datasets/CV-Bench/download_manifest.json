@@ -1,0 +1,62 @@
+{
+  "repo_id": "nyu-visionx/CV-Bench",
+  "revision": "bc284db50d036958861cb60cdd7b77612052ce0d",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "28df5f900b358436f0267334b3e3e9af33f917ba",
+      "size": 2307,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "68c291f087b32de3464cb19a2a53796e83612245",
+      "size": 6136,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "ef3810705f8c5269ae9539a939def48499efdb48",
+      "size": 1909,
+      "path": "build_img.py"
+    },
+    {
+      "type": "file",
+      "oid": "15b1b7dee839c7fd387cf44fb255af93d2c03b24",
+      "size": 820585,
+      "path": "test_2d.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "c53c9f8f7366e553dd28ce5f9004be0471937ade",
+      "size": 184906137,
+      "lfs": {
+        "oid": "33196034ef4bf3265cae4a7ff5c4071b2ff1cc21123e8e285c6a91393897ecbc",
+        "size": 184906137,
+        "pointerSize": 134
+      },
+      "xetHash": "9c715c989b7c21ee3e833e96e828e47113435bf4770c6ac8cbe648163487a3a1",
+      "path": "test_2d.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c380dbca0bf89f23f22b619729afa776ce3248a3",
+      "size": 1069448,
+      "path": "test_3d.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "24c0b3060298d0b8073fcc0725bac438ebacb68b",
+      "size": 219902227,
+      "lfs": {
+        "oid": "ef91fe8b5392eb2a16e318ca68fa02449d45ba1e152afece12a0a526e9fbbc25",
+        "size": 219902227,
+        "pointerSize": 134
+      },
+      "xetHash": "8a8ef987f9fd3c21395796334beab367a76c912b44b63b4eb27b0338b0793426",
+      "path": "test_3d.parquet"
+    }
+  ]
+}

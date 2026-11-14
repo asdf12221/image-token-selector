@@ -1,0 +1,50 @@
+{
+  "repo_id": "etri-vilab/MultihopSpatial",
+  "revision": "6c962f5227acc133d2196cbf89f09441c7ccb703",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "3caf44890b1a94198af0301be50a1aa98ceb1fa7",
+      "size": 2560,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "aad939b4d323caa7a16b0e441fdd4dbbbf20fd48",
+      "size": 8019,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "40b2009f1f42babd52326192e2693ad00ca9001b",
+      "size": 3652047,
+      "path": "data/multihop_test_4500.json"
+    },
+    {
+      "type": "file",
+      "oid": "8cf013d290c3d3d0c144c758617c827f726ed29a",
+      "size": 698259681,
+      "lfs": {
+        "oid": "e048d992835a1409f2e705c3fb2daec4f48e16d9737b9b2503a3f02e38bfe602",
+        "size": 698259681,
+        "pointerSize": 134
+      },
+      "xetHash": "2e9913d78c6512268230705fb1a9cde89624ad80d9efccb6252a930ec30c9d7c",
+      "path": "parquet/test-00000-of-00001.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "fff24593f0d5e44cd5e9583d48ff0eee1e2d7cc0",
+      "size": 1770396,
+      "lfs": {
+        "oid": "9a637137c906a248e3109d06568acd4a9462d94d7de19e6cdc6d35dac323b987",
+        "size": 1770396,
+        "pointerSize": 132
+      },
+      "xetHash": "2688daa1b181d8346aa277414b96f15f868a4eedfe17259bec28ebf0b4e65d34",
+      "path": "teaser_2.png"
+    }
+  ]
+}

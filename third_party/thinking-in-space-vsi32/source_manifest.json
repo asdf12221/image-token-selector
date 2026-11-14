@@ -1,0 +1,27 @@
+{
+  "repository": "vision-x-nyu/thinking-in-space",
+  "revision": "51e089c3ae69b9435e9489058610f5b3964c56a8",
+  "retrieved_at": "2026-10-24T16:17:41.652972+08:00",
+  "files": {
+    "README.md": {
+      "sha256": "c4bdc146002b9ce49ddf56e4f4d8015ff7d79440644ee26e94a3490d3490ab7c",
+      "url": "https://api.github.com/repos/vision-x-nyu/thinking-in-space/contents/README.md?ref=51e089c3ae69b9435e9489058610f5b3964c56a8"
+    },
+    "lmms_eval/models/model_utils/load_video.py": {
+      "sha256": "8715bbbed67fb45f584d13e933e43f8ae7c72c4dcddf6b6ea51811280af6f88a",
+      "url": "https://api.github.com/repos/vision-x-nyu/thinking-in-space/contents/lmms_eval/models/model_utils/load_video.py?ref=51e089c3ae69b9435e9489058610f5b3964c56a8"
+    },
+    "lmms_eval/tasks/vsibench/vsibench.yaml": {
+      "sha256": "07de6ffda0ec523c23b462bb2cd5543b4fad11f649f5cfc62a5d73bce6b57968",
+      "url": "https://api.github.com/repos/vision-x-nyu/thinking-in-space/contents/lmms_eval/tasks/vsibench/vsibench.yaml?ref=51e089c3ae69b9435e9489058610f5b3964c56a8"
+    },
+    "lmms_eval/tasks/vsibench/utils.py": {
+      "sha256": "1cdfd6a839120c4e8d4de6640a3b1d9009cf93755a586e1348ddd4687693bc97",
+      "url": "https://api.github.com/repos/vision-x-nyu/thinking-in-space/contents/lmms_eval/tasks/vsibench/utils.py?ref=51e089c3ae69b9435e9489058610f5b3964c56a8"
+    },
+    "evaluate_all_in_one.sh": {
+      "sha256": "544d119c9cc318fb412699fe4a5c141f29d965709dd0bb107ec3eeeb7b4d238d",
+      "url": "https://api.github.com/repos/vision-x-nyu/thinking-in-space/contents/evaluate_all_in_one.sh?ref=51e089c3ae69b9435e9489058610f5b3964c56a8"
+    }
+  }
+}

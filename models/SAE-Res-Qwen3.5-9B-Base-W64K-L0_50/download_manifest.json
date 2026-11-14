@@ -1,0 +1,357 @@
+{
+  "repository": "Qwen/SAE-Res-Qwen3.5-9B-Base-W64K-L0_50",
+  "revision": "7bb2370d360e566b2d8acb8b3d15a0b2b88f52a8",
+  "expected_bytes": 68728572253,
+  "base_model": "Qwen/Qwen3.5-9B-Base",
+  "width": 65536,
+  "top_k": 50,
+  "layers": 32,
+  "hook_point": "language-model residual stream",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "8c6d46e03a7e839e8629a2afd8917c00779bfb97",
+      "size": 11344
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "775a4ea03dcf9822e3684094983a35a0df9e4412",
+      "size": 6503
+    },
+    {
+      "rfilename": "app.py",
+      "blobId": "e558c588a0a02260f4efe3f95121c0555411221f",
+      "size": 85178
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "0d2d52182a72e6dd2daf03ab213e942d3b68b61e",
+      "size": 513
+    },
+    {
+      "rfilename": "layer0.sae.pt",
+      "blobId": "4d01536c494e4f0e9de90c1aeb6dcbc60ac29a4c",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "69129f6ae26396234ab8e53b98caf074cf75150ff8c8dec3e00cd31d39f979fe",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer1.sae.pt",
+      "blobId": "f1c4e49fa644e6be847c00ed491882b98cb6e6c3",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "fd4a1339ecb1eeae3b8274440158871c96413492c4d5e640679b1cbb47043513",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer10.sae.pt",
+      "blobId": "c09eb49ffafc819e12f7a1fbbc8a3d519f3f5a0d",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "96734ab9b2b10b768677009a20f587ab99ba123313463293c0d83c7d63bccd37",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer11.sae.pt",
+      "blobId": "9d1b7c39a62cc71106bf36555c155727ecb5e1e3",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "e742a79a5912597777f63138a9cc6dc32b03b14ab97c26ccd53e0eb0ec37383c",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer12.sae.pt",
+      "blobId": "a465b44c2999efb3fb1f221f737e934b4b1b90bc",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "2cea61ef74a4d33d59329f7e3d1ddfb4a8cdf3c24acdbc05fc26209679a262d8",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer13.sae.pt",
+      "blobId": "6d6f47d4df7578aa33113769c0a6ff3d5fa46cc1",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "6d3e59e274dde3788878d33a4699b627a3db6df609d925554bde47360481d782",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer14.sae.pt",
+      "blobId": "d6b5f79431160ce585b9df13816f730b3dd96d75",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "72068fa563576c2cf56845578b572016983b0b1e16839dfa6164e6b870378718",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer15.sae.pt",
+      "blobId": "dfd3efe44e145306a3e1df48b11be714727e25e1",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "cfcf588026d0a6f705c0698c0fff35cd60aab2ab8e30068a053a0d3f30870cf4",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer16.sae.pt",
+      "blobId": "7b659aaf8e7abe47a22675eb4f725be42ba8636e",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "ee9ed8c3b0ad9db9e693e7dcb2d514c73ecbe5142c9f372181b411728a8dd53c",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer17.sae.pt",
+      "blobId": "c9d6582c40a403a206a8510b37384eb0b4ccab49",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "6932199f08e4204716eef069c3dbc5ecf4e09b564425d0e057600e984b1257da",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer18.sae.pt",
+      "blobId": "e4e9f599accf487dc676fdaf645822f6eaa57534",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "6129684c7157bce8d80f14ced2ff226199e428dfdee1c1628fa14dc8d1326290",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer19.sae.pt",
+      "blobId": "3a65d668d1bb13d7dad34459b91c7cc026a57250",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "9dea64a8f57adc672d33d5d7eb6803e00bdb03db54d29569092fa149e14a343c",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer2.sae.pt",
+      "blobId": "e36ddd76768a6a1836ce39cfd497b569b4a60926",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "beaa1b97df06afcf92bb81635d1324ba66b7e22cb20e82e6e7e8391e234bc8c6",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer20.sae.pt",
+      "blobId": "2495e9c69839f32237f6e2e01d9be74988acaf02",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "e4edf66b6d80ae68abfd3f4c6fb4abaaa6c5eb3384578430a1f312e64c16a02c",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer21.sae.pt",
+      "blobId": "385aa0afa41fa3a151d5a5969671dba6eb5c45a7",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "2ea6dca47bfc4f8f87c35d58aa268e9ce4590e9ed382e022a96160fff0db7692",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer22.sae.pt",
+      "blobId": "3a424e2f1e5136a3f34fbaf6d361d69613cbb1dc",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "783f4fe04adcb6bf304097e5dd0fd5e29c08f242baed03473cb8c12879c2e8c6",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer23.sae.pt",
+      "blobId": "2ed71b16c7b63fde5596d43a445a579e1d45674b",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer24.sae.pt",
+      "blobId": "21014074d624acf7a23a71932199d796485963ae",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "de3a8016fb405890542ef39cf7dea75483f300cf3147783068fa6d9488865963",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer25.sae.pt",
+      "blobId": "a011f4c023d9d7f6cec73e213c34b1052467bd71",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "f68ada68522e042de7b0b57e5f6d283575d55eb5b9f7a00210ffb30cb38fa827",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer26.sae.pt",
+      "blobId": "dc8ed7960d2d4d062b6a6640b07eeed3b3f509b2",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "b2ca4d2c2612a8b01fb583ed405e0e54e5cf99b2edf3c01719590a3fdfac4085",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer27.sae.pt",
+      "blobId": "038fa8193175602bc21e6b34c96028984889c16e",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "1704cc58e8457d01bcc8017dc0ada9e54705199e045905fa5604410cd1646fa1",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer28.sae.pt",
+      "blobId": "a9ec9cb9f62c4a5b4d26b39d95e81ac71eb9bded",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "c0b35e4c81ca05f3bd90e1b0718a6df7a56ff2216556b92e36d89cd97f6cd6d3",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer29.sae.pt",
+      "blobId": "cddd4835b3bb273f6636fee5a3da29fc83c87fbb",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "2ca7c8f787832210ad4b917767843c4f4e211fd50246e75b157cc89af2a29818",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer3.sae.pt",
+      "blobId": "001a63acdbac04322051cabdd18425d3793cc692",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "01518d66f44f565fda621f51fa8eb330d713b7d998c037c8650f21ca3fb0063b",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer30.sae.pt",
+      "blobId": "13ab3044f652bfe9c09e09516b4b4d40867c1131",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "328a4fff07cfb8b3d6c5454e5b66386d3213657f1e9c5ade90608a2375be9898",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer31.sae.pt",
+      "blobId": "75e700727a95e7b53f085f0bba3928f3445ae948",
+      "size": 2147764603,
+      "lfs": {
+        "sha256": "c0a76e3b4be583344525acbef6306784b26ecd085d73cc3349d86f7e0a3650a4",
+        "size": 2147764603,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer4.sae.pt",
+      "blobId": "1f65cc389508a00c4204f16dbd74b23c0ee48c44",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "6ee654feaa411556f93462ce2c8957f7de7914feb958b4da43e89c9fa2ebd14d",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer5.sae.pt",
+      "blobId": "2bb1756008d5a8db063797d87db2b902da69b27e",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "52240b6dc265d60604f8c73d5f85cc35e946952be1df8bd4b3a75449c998a79e",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer6.sae.pt",
+      "blobId": "8bb831665b11d634dd89e9bb1d024e8aa386cb36",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "0ea8e99dac31fb9189608850d8f03e83182d0cde9706d3cef7bfb87895d8ea55",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer7.sae.pt",
+      "blobId": "d99d6e7af6e30117c6d8e186fc3fb12e44586b1a",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "3cd689b403efcb1cec1feb9c65d000bcfa1149f85df152f30098424753ba0817",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer8.sae.pt",
+      "blobId": "732a1451e9ac1d56f6d83e72a831a1132dccccd1",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "a7f79a9d930054189bdd76f256e75a8d9363d749e51254dc8beb011c68d1a47f",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "layer9.sae.pt",
+      "blobId": "8bf2a776ba2da0e28280e613f0d28f7a3b07995d",
+      "size": 2147764593,
+      "lfs": {
+        "sha256": "396e3027091cf9df31b639dd4a6916b170e83df3bbb6cedf42108e042dd0bddf",
+        "size": 2147764593,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

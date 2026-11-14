@@ -1,0 +1,152 @@
+{
+  "repo_id": "nyu-visionx/Cambrian-S-7B",
+  "revision": "556e72fded09352f6aa4e9c100c9f39e6fe0fba7",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "ba6464837fbab355cbdda7827dae38feabcae2a5",
+      "size": 4856,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "482ced4679301bf287ebb310bdd1790eb4514232",
+      "size": 605,
+      "path": "added_tokens.json"
+    },
+    {
+      "type": "file",
+      "oid": "111ba45c327337ea26c06385aa7a12d16388df86",
+      "size": 1727,
+      "path": "config.json"
+    },
+    {
+      "type": "file",
+      "oid": "be7afc71cd04294d012e7f1282fa793d1f098313",
+      "size": 243,
+      "path": "generation_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "8488ce08857fb9abc0dd05fd9f399d6d0234686f",
+      "size": 1670344,
+      "path": "merges.txt"
+    },
+    {
+      "type": "file",
+      "oid": "ae2d85d38f42905028a69e6185f6a7818470405c",
+      "size": 4976701640,
+      "lfs": {
+        "oid": "e738bb12b76be034c06c8253c4e42404e968f69918be60a69709327ef640fd62",
+        "size": 4976701640,
+        "pointerSize": 135
+      },
+      "xetHash": "1cd63c67925a1df40cb522021b5c4e0646b9204982541f43ca48f45d3f8d0d51",
+      "path": "model-00001-of-00007.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "97f8d7bdd464cb0d7dc6d84e5a078e9cab4e0849",
+      "size": 4778622352,
+      "lfs": {
+        "oid": "8bbc343711858878a7b198e5c8037454851f5480df958319f7ebb4de90b7a2c0",
+        "size": 4778622352,
+        "pointerSize": 135
+      },
+      "xetHash": "1a6c1d19ed50902868eb1fb47bdb6c221dae25d4fb5d01cfac6d2f6910307e40",
+      "path": "model-00002-of-00007.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "9929ea44a2c57b6b0382befc23d70929f72bf21a",
+      "size": 4932743960,
+      "lfs": {
+        "oid": "70fb52aa6f85dd1cbcd758e779869c2717a9a17d9ab90d173ac0fd6c53da7ac1",
+        "size": 4932743960,
+        "pointerSize": 135
+      },
+      "xetHash": "4cf55244a0dbf48ad338eb204f299d7b65f3b753242a2d478212869995e32924",
+      "path": "model-00003-of-00007.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "2d64f2802127040e4ceaf3065dd693278714a7eb",
+      "size": 4932743992,
+      "lfs": {
+        "oid": "982282f33aa3e1f572dd2485e51a8a4295e208af59d380d2a975da2e24b86076",
+        "size": 4932743992,
+        "pointerSize": 135
+      },
+      "xetHash": "2f2086b0e82cd400e4a706a0a5ccdd131ca8f56b9cf6abc2fb84229c465fd74c",
+      "path": "model-00004-of-00007.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "4fea86cd74763365c7cf2773fc43fe4243a11fc6",
+      "size": 4998852296,
+      "lfs": {
+        "oid": "12836d24aa086369ccb4ede1e7aee380788c4ba72ee74a488faa0b376bd9eb69",
+        "size": 4998852296,
+        "pointerSize": 135
+      },
+      "xetHash": "fb670237df2c2350957dc7d4f07de6ae6a68f0ff6406cba2784c8da0f5fc49d2",
+      "path": "model-00005-of-00007.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "5272ce58e5bc5b8b847f2145251ff76262e7b74e",
+      "size": 4990226912,
+      "lfs": {
+        "oid": "667adfe9f009b545f21cf90b5cdcf8a8e5e9c6421d65057c4c851a1637365f6c",
+        "size": 4990226912,
+        "pointerSize": 135
+      },
+      "xetHash": "8d36b779c1cbdea9c6b8a0a7d27c4ff4b564e3776ed081e27d2bee98562549b9",
+      "path": "model-00006-of-00007.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "817053ad352f1ea4e0192804937917485b7b4f4b",
+      "size": 2511613624,
+      "lfs": {
+        "oid": "163217a23d0632de393f0dd1891f4fbaa7159b3d71a945126ba9038f5ac5f671",
+        "size": 2511613624,
+        "pointerSize": 135
+      },
+      "xetHash": "86937218fcf47d9a12ddda07ce15b1751e437ba16f9d87a3084f51bb6165764d",
+      "path": "model-00007-of-00007.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "b3279d12f0f9245b140ca6a1db937cc04a0b3938",
+      "size": 85463,
+      "path": "model.safetensors.index.json"
+    },
+    {
+      "type": "file",
+      "oid": "82d7bbe2e7e07e58d5ea1de61455b79358e6957b",
+      "size": 499,
+      "path": "special_tokens_map.json"
+    },
+    {
+      "type": "file",
+      "oid": "7ca7bc4ea4501c5fde6df3428dedac4c1d855f64",
+      "size": 7332,
+      "path": "tokenizer_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "6bce3a0a3866c4791a74d83d78f6824c3af64ec3",
+      "size": 3383407,
+      "path": "vocab.json"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "repo_id": "YuyouZhang/SpinBench",
+  "revision": "291aaab6aa820f9975eff8a193914a240f5a60fe",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "1ef325f1b111266a6b26e0196871bd78baa8c2f3",
+      "size": 2461,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "d519f4b0a1c849b87b03666a2e17ac549427775c",
+      "size": 3007,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "dc9532046caf175ebe9efd5a91406a05ddcb3b97",
+      "size": 1327862,
+      "lfs": {
+        "oid": "ad0956a5fd575b00006f929459dd6b08bfc51a8a34b6b1b8bd9a30bf296264b2",
+        "size": 1327862,
+        "pointerSize": 132
+      },
+      "xetHash": "85a8dda1b32bda3d5db7a9ac6736ac768df82c1b79c6f802ea6919e09247a87d",
+      "path": "assets/overview_example.png"
+    },
+    {
+      "type": "file",
+      "oid": "24fd8f2882da8076b1ea1d441df82b4003fe94d7",
+      "size": 9365,
+      "path": "assets/spinbench_logo.png"
+    },
+    {
+      "type": "file",
+      "oid": "9286350e153727e722fce030b4b57c76b9d5be0a",
+      "size": 150737171,
+      "lfs": {
+        "oid": "116a9883eb6fb4dd37a63684f3fbc0326e79f9b7f471e10cdc5fbc4da69f95a3",
+        "size": 150737171,
+        "pointerSize": 134
+      },
+      "xetHash": "58445248e2487de169f6f85553abdea59583e63e84b70ea7d3348df0368af1a3",
+      "path": "images.zip"
+    },
+    {
+      "type": "file",
+      "oid": "45fc6a0f67e123903c51a4b45066ee4aa70ccdef",
+      "size": 1809544,
+      "path": "test.jsonl"
+    },
+    {
+      "type": "file",
+      "oid": "cd27fc321c73a982ea2c8ebbc8d421d12ce4c961",
+      "size": 145776,
+      "path": "test_small.jsonl"
+    }
+  ]
+}

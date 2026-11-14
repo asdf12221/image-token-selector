@@ -1,0 +1,7 @@
+# Install into isolated Cambrian venv with --no-deps --ignore-installed.
+transformers==4.39.2
+tokenizers==0.15.2
+accelerate==0.34.2
+huggingface-hub==0.25.2
+diffusers==0.27.2
+peft==0.10.0

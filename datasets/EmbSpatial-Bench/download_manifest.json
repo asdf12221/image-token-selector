@@ -1,0 +1,32 @@
+{
+  "repo_id": "Phineas476/EmbSpatial-Bench",
+  "revision": "e2733cacf0f20371518c687176e881d79644e61e",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "7abed5779261aaa29a6baaa5818f6064d674db7e",
+      "size": 2421,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "a6be6e1627b4cfbd51690d4920cd10f2e0498d7a",
+      "size": 956,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "e1f4b85cdfefd251f2c5cbb67865172496542102",
+      "size": 253512493,
+      "lfs": {
+        "oid": "f9427218bb69afa218ca075e7efc1ca7a0a2379f87c0b55e4813ca19b9de0fa8",
+        "size": 253512493,
+        "pointerSize": 134
+      },
+      "xetHash": "e085bf3064ec046198e994fcdcbcadc5c18a2785959ce9f4a73caa766017f5da",
+      "path": "embspatial_bench.json"
+    }
+  ]
+}

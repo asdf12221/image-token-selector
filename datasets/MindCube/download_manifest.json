@@ -1,0 +1,32 @@
+{
+  "repo_id": "MLL-Lab/MindCube",
+  "revision": "9c941b46a6bd65b6914669ef7a579948fc9c8467",
+  "endpoint": "https://hf-mirror.com",
+  "verified": true,
+  "files": [
+    {
+      "type": "file",
+      "oid": "1ef325f1b111266a6b26e0196871bd78baa8c2f3",
+      "size": 2461,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "2b0224e89e31ae473d8a4c5e7ab8478e08d19d74",
+      "size": 2474,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "59b8a79c0c7e14006458c34dfa212acd61db8291",
+      "size": 643961690,
+      "lfs": {
+        "oid": "714c8961d66e9662c826d2202493a7d86cbe31797cf41e3a0567cb4d72b0aaa8",
+        "size": 643961690,
+        "pointerSize": 134
+      },
+      "xetHash": "b77fb386dbbe59a6ee96bebf3e3d68ce0663140b5bd1218e9afcfd2c1b3d9e46",
+      "path": "data.zip"
+    }
+  ]
+}
