@@ -4,6 +4,8 @@
 
 实验报告：[Gold-IG 实验总结（2026-11-15）](docs/gold-ig-experiment-summary-20261115.md)，汇总跨模型、干预方式、目标答案对照、跨数据集与 SAE 分析结果。
 
+分布分析：[Gold-IG 分布特征（2026-11-15）](docs/gold-ig-distribution-20261115.md)，包含完整数据的正负比例、贡献集中度、抵消程度、任务差异，以及统计图和逐题统计。
+
 ## 目录
 
 - `scripts/`：实验、评测、分析及部分模型下载脚本；参见 [脚本说明](scripts/README.md)。
