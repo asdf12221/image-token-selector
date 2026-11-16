@@ -19,6 +19,12 @@
 | SpinBench 50 步 IG，单卡独立实验 | `run_visual_ig_ablation.py` |
 | 八组 IG 实验排队与显卡分配 | `run_visual_ig_campaign.py` |
 | IG 结果复算、排名与保留掩码审计 | `summarize_visual_ig_ablation.py` |
+| SpinBench 均衡选项打乱、完整解释与逐题复核 | `run_balanced_option_evaluation.py` |
+| 选项重测全量映射/评分审计、浏览器与报告 | `analyze_balanced_option_evaluation.py`、`export_balanced_option_review.py`、`report_balanced_option_evaluation.py` |
+| 作者原始评分重放与 Qwen3.5 推理脚本兼容性检查 | `replay_spinbench_official_scoring.py`、`audit_spinbench_official_inference.py` |
+| 十题原图 / Gold-positive 均值替换答题与描述对照 | `run_answer_description_comparison.py`、`audit_answer_description_comparison.py`、`recheck_description_image_count.py` |
+| 11 benchmark / 112 任务 image token 打乱筛查、独立图片复测及评分审计 | `run_cross_task_image_shuffle.py`、`launch_cross_task_image_shuffle.py`、`prepare_image_shuffle_confirmation.py`、`report_cross_task_image_shuffle.py`、`audit_cross_task_image_shuffle.py`、`finalize_cross_task_image_shuffle.py` |
+| projector 前后 Gold-IG 固定 256 题对照及顺序调度（最多四卡） | `run_preprojector_gold_ig.py`、`launch_preprojector_gold_ig.py`、`report_preprojector_gold_ig.py`、`continue_shuffle_then_preprojector.py` |
 | 全候选 IG 选区交集推理及每图等数量随机对照 | `run_shared_option_tokens.py` |
 | SpinBench 关键物体定位、裁剪复核与等预算 token 保留 | `run_object_region_ablation.py` |
 | 关键物体实验：先三题验证，再排队全量运行 | `run_object_region_campaign.py` |

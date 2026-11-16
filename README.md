@@ -6,6 +6,18 @@
 
 分布分析：[Gold-IG 分布特征（2026-11-15）](docs/gold-ig-distribution-20261115.md)，包含完整数据的正负比例、贡献集中度、抵消程度、任务差异，以及统计图和逐题统计。
 
+机制与无答案筛选：[正 Gold-IG token 分析（2026-11-16）](docs/positive-gold-ig-mechanisms-20261116.md)，包含逐层激活、白化、候选公共方向、答案读出轨迹，以及按共享图片隔离的监督与真实掩码实验。
+
+直接 token 选择：[无正确答案的正 token 选择器（2026-11-16）](docs/direct-token-selector-20261116.md)，包含候选交集的数学保证、直接正负分类器、token 可视化及全部 2,739 题的真实生成结果。
+
+残余错误：[Gold-IG 后仍答错的题（2026-11-16）](docs/gold-ig-failures-20261116.md)，包含全部错题浏览器、负 token 恢复、长生成评分审计和选项交换实验。
+
+选项重测：[多次打乱与逐题复核（2026-11-16）](docs/balanced-option-evaluation-20261116.md)，包含全部 2,739 题的均衡排列、完整解释、映射投票、逐题复核和可筛选的原图/响应浏览器。
+
+官方脚本核对：[官方评分重放](docs/gold-ig-official-scoring-20261116.md)与[Qwen3.5 推理适配审计](docs/official-spinbench-qwen35-compatibility-20261116.md)，区分作者原始评分、后端与 thinking 控制、图片顺序，以及尚未执行的 LMDeploy 引擎验证。
+
+答题与描述对照：[十题四条件实验](docs/answer-description-ten-20261116.md)，包含原图、Gold-positive 均值替换后的完整回答与图片描述，以及单图描述的图数复核。
+
 ## 目录
 
 - `scripts/`：实验、评测、分析及部分模型下载脚本；参见 [脚本说明](scripts/README.md)。
