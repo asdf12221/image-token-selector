@@ -18,6 +18,10 @@
 
 答题与描述对照：[十题四条件实验](docs/answer-description-ten-20261116.md)，包含原图、Gold-positive 均值替换后的完整回答与图片描述，以及单图描述的图数复核。
 
+跨任务打乱：[image token 顺序敏感性实验](docs/cross-task-image-shuffle-20261116.md)，覆盖 11 个 benchmark、112 个任务分层及独立图片 / 已知场景复测。
+
+归因位置对照：[projector 前后 Gold-IG](docs/preprojector-gold-ig-20261116.md)，固定 256 题、正值 / 前 50% / 随机及按合并组对齐的对照。
+
 ## 目录
 
 - `scripts/`：实验、评测、分析及部分模型下载脚本；参见 [脚本说明](scripts/README.md)。
