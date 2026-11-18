@@ -1,5 +1,9 @@
 # 目录调整记录
 
+## 2026-11-18：实验报告导航
+
+根目录 README 改为成果入口，新增[主结果](experiment-results.md)、[失败实验与评测问题](negative-results.md)和[历史实验索引](experiment-index.md)。保留原报告、脚本和本地结果路径，避免改变历史复现入口或断点引用。
+
 ## 2026-11-09：两个研究项目
 
 新增 `projects/training-free-steering/` 和 `projects/image-token-selector/` 两个入口。现有实验均归属 Image Token Selector；Training Free Steering 使用自己的 `scripts/`、`results/` 和 `docs/`，未来按需要增加项目专属目录。新项目的结果应写在各自的 `results/` 中。
