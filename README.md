@@ -12,6 +12,7 @@ Gold-IG 用标准答案计算归因，是 **oracle 对照**。目前没有可信
 
 - [主结果与对照](docs/experiment-results.md)：完整条件表、评测口径、跨模型与跨数据集证据。
 - [失败实验与评测问题](docs/negative-results.md)：输入 patch、无答案筛选、V 增强、选项重排，以及 Gold-IG 后仍答错的原因。
+- [Gold-IG 步数与速度](docs/reports/pre-ig-speed-20261118/report.md)：10 步归因约快 4.95 倍，但 top50 在独立留出集上下降 7.81 个百分点。
 - [历史实验索引](docs/experiment-index.md)：归因机制、跨任务打乱、逐题分析、原始协议与复现入口。
 
 ## 复现
