@@ -1,0 +1,64 @@
+{
+  "cv_bench": {
+    "reordered_full": {
+      "n": 2638,
+      "counts": {
+        "terminal_correct": 1968,
+        "echo_correct": 2285,
+        "official_correct": 2285
+      },
+      "truncated": 0,
+      "word_prefix": 0,
+      "word_prefix_counted_correct": 0,
+      "word_prefix_correct_without_terminal_or_echo": 0,
+      "source_weighted": {
+        "terminal_correct": 0.7371019276245425,
+        "echo_correct": 0.8680782383012962,
+        "official_correct": 0.8680782383012962
+      }
+    },
+    "reordered_mean": {
+      "n": 2638,
+      "counts": {
+        "terminal_correct": 2208,
+        "echo_correct": 2410,
+        "official_correct": 2410
+      },
+      "truncated": 0,
+      "word_prefix": 0,
+      "word_prefix_counted_correct": 0,
+      "word_prefix_correct_without_terminal_or_echo": 0,
+      "source_weighted": {
+        "terminal_correct": 0.8337708511181106,
+        "echo_correct": 0.9162372930833161,
+        "official_correct": 0.9162372930833161
+      }
+    }
+  },
+  "embspatial": {
+    "reordered_full": {
+      "n": 3640,
+      "counts": {
+        "terminal_correct": 2723,
+        "echo_correct": 2786,
+        "official_correct": 2786
+      },
+      "truncated": 0,
+      "word_prefix": 0,
+      "word_prefix_counted_correct": 0,
+      "word_prefix_correct_without_terminal_or_echo": 0
+    },
+    "reordered_mean": {
+      "n": 3640,
+      "counts": {
+        "terminal_correct": 3042,
+        "echo_correct": 3152,
+        "official_correct": 3152
+      },
+      "truncated": 0,
+      "word_prefix": 0,
+      "word_prefix_counted_correct": 0,
+      "word_prefix_correct_without_terminal_or_echo": 0
+    }
+  }
+}

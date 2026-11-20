@@ -1,0 +1,98 @@
+{
+  "n": 2739,
+  "expected": 2739,
+  "exclusions": [],
+  "conditions": {
+    "original_full": {
+      "correct": 1822,
+      "accuracy": 0.6652062796641109,
+      "truncated": 0,
+      "no_terminal": 16
+    },
+    "original_mean": {
+      "correct": 2111,
+      "accuracy": 0.7707192405987586,
+      "truncated": 0,
+      "no_terminal": 7
+    },
+    "reordered_full": {
+      "correct": 1835,
+      "accuracy": 0.6699525374224169,
+      "truncated": 0,
+      "no_terminal": 31
+    },
+    "reordered_mean": {
+      "correct": 1967,
+      "accuracy": 0.7181453085067543,
+      "truncated": 0,
+      "no_terminal": 20
+    }
+  },
+  "comparisons": [
+    {
+      "method": "original_mean",
+      "reference": "original_full",
+      "field": "terminal_correct",
+      "n": 2739,
+      "clusters": 1153,
+      "accuracy": 0.7707192405987586,
+      "reference_accuracy": 0.6652062796641109,
+      "gain_pp": 10.551296093464767,
+      "ci95_pp": [
+        8.950763439347032,
+        12.18619988096886
+      ],
+      "gained": 354,
+      "lost": 65,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        10.551296093464767,
+        10.551296093464767
+      ]
+    },
+    {
+      "method": "reordered_mean",
+      "reference": "reordered_full",
+      "field": "terminal_correct",
+      "n": 2739,
+      "clusters": 1153,
+      "accuracy": 0.7181453085067543,
+      "reference_accuracy": 0.6699525374224169,
+      "gain_pp": 4.819277108433735,
+      "ci95_pp": [
+        3.4924925695212297,
+        6.129973088840856
+      ],
+      "gained": 249,
+      "lost": 117,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        4.819277108433735,
+        4.819277108433735
+      ]
+    },
+    {
+      "method": "reordered_full",
+      "reference": "original_full",
+      "field": "terminal_correct",
+      "n": 2739,
+      "clusters": 1153,
+      "accuracy": 0.6699525374224169,
+      "reference_accuracy": 0.6652062796641109,
+      "gain_pp": 0.4746257758305951,
+      "ci95_pp": [
+        -1.4581263717471225,
+        2.4157798876349967
+      ],
+      "gained": 481,
+      "lost": 468,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        0.4746257758305951,
+        0.4746257758305951
+      ]
+    }
+  ],
+  "gain_change_pp": -5.732018985031033,
+  "gain_change_ci95_pp": [
+    -7.827690605386212,
+    -3.6135601161414947
+  ]
+}

@@ -4,6 +4,7 @@
 
 | 用途 | 脚本 |
 |---|---|
+| SpinBench 一步 Pre-IG 均值替换 + 换序（主入口） | `run_spinbench_pre_ig_mean.py` |
 | Cambrian-S-7B 下载 | `download_cambrian_s_7b.py` |
 | Qwen3.5-9B 下载 | `download_qwen35_9b.py` |
 | Qwen2.5-VL-7B-Instruct 下载与断点续传 | `download_qwen25_vl_7b.py` |

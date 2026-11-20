@@ -1,0 +1,173 @@
+{
+  "n": 300,
+  "expected": 300,
+  "counts": {
+    "original_full": {
+      "correct": 110,
+      "accuracy": 0.36666666666666664,
+      "truncated": 0,
+      "no_terminal": 172
+    },
+    "original_mean": {
+      "correct": 122,
+      "accuracy": 0.4066666666666667,
+      "truncated": 0,
+      "no_terminal": 166
+    },
+    "reordered_full": {
+      "correct": 66,
+      "accuracy": 0.22,
+      "truncated": 0,
+      "no_terminal": 223
+    },
+    "reordered_mean": {
+      "correct": 74,
+      "accuracy": 0.24666666666666667,
+      "truncated": 0,
+      "no_terminal": 221
+    }
+  },
+  "comparisons": [
+    {
+      "method": "original_mean",
+      "reference": "original_full",
+      "field": "terminal_correct",
+      "n": 300,
+      "clusters": 142,
+      "accuracy": 0.4066666666666667,
+      "reference_accuracy": 0.36666666666666664,
+      "gain_pp": 4.0,
+      "ci95_pp": [
+        0.3246753246753247,
+        7.77027027027027
+      ],
+      "gained": 19,
+      "lost": 7,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "method": "reordered_mean",
+      "reference": "reordered_full",
+      "field": "terminal_correct",
+      "n": 300,
+      "clusters": 142,
+      "accuracy": 0.24666666666666667,
+      "reference_accuracy": 0.22,
+      "gain_pp": 2.666666666666667,
+      "ci95_pp": [
+        -0.3246753246753247,
+        5.704697986577181
+      ],
+      "gained": 15,
+      "lost": 7,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        2.666666666666667,
+        2.666666666666667
+      ]
+    },
+    {
+      "method": "reordered_full",
+      "reference": "original_full",
+      "field": "terminal_correct",
+      "n": 300,
+      "clusters": 142,
+      "accuracy": 0.22,
+      "reference_accuracy": 0.36666666666666664,
+      "gain_pp": -14.666666666666666,
+      "ci95_pp": [
+        -19.666666666666668,
+        -9.666666666666666
+      ],
+      "gained": 13,
+      "lost": 57,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        -14.666666666666666,
+        -14.666666666666666
+      ]
+    }
+  ],
+  "echo_comparisons": [
+    {
+      "method": "original_mean",
+      "reference": "original_full",
+      "field": "echo_correct",
+      "n": 300,
+      "clusters": 142,
+      "accuracy": 0.8966666666666666,
+      "reference_accuracy": 0.8466666666666667,
+      "gain_pp": 5.0,
+      "ci95_pp": [
+        2.666225165562914,
+        7.77027027027027
+      ],
+      "gained": 16,
+      "lost": 1,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "method": "reordered_mean",
+      "reference": "reordered_full",
+      "field": "echo_correct",
+      "n": 300,
+      "clusters": 142,
+      "accuracy": 0.89,
+      "reference_accuracy": 0.8366666666666667,
+      "gain_pp": 5.333333333333334,
+      "ci95_pp": [
+        2.7586206896551726,
+        8.065605928509148
+      ],
+      "gained": 18,
+      "lost": 2,
+      "gain_bounds_if_truncated_outputs_resolved_pp": [
+        5.333333333333334,
+        5.333333333333334
+      ]
+    }
+  ],
+  "echoes": {
+    "reordered_mean": 221,
+    "original_full": 171,
+    "original_mean": 165,
+    "reordered_full": 223
+  },
+  "gain_change_pp": -1.3333333333333335,
+  "gain_change_ci95_pp": [
+    -5.660534591194968,
+    2.73972602739726
+  ],
+  "by_stratum": {
+    "visual_discrimination": {
+      "original_full": {
+        "correct": 110,
+        "accuracy": 0.36666666666666664,
+        "truncated": 0,
+        "no_terminal": 172
+      },
+      "original_mean": {
+        "correct": 122,
+        "accuracy": 0.4066666666666667,
+        "truncated": 0,
+        "no_terminal": 166
+      },
+      "reordered_full": {
+        "correct": 66,
+        "accuracy": 0.22,
+        "truncated": 0,
+        "no_terminal": 223
+      },
+      "reordered_mean": {
+        "correct": 74,
+        "accuracy": 0.24666666666666667,
+        "truncated": 0,
+        "no_terminal": 221
+      }
+    }
+  }
+}

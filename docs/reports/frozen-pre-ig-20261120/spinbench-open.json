@@ -1,0 +1,675 @@
+{
+  "expected": 1435,
+  "n": 1435,
+  "scoring": {
+    "open_full": {
+      "exact_or_predefined_alias": 852,
+      "needs_review": 583
+    },
+    "open_mean": {
+      "exact_or_predefined_alias": 858,
+      "needs_review": 577
+    }
+  },
+  "conservative_pair": {
+    "method": "open_mean",
+    "reference": "open_full",
+    "field": "strict_correct",
+    "n": 1435,
+    "clusters": 532,
+    "accuracy": 0.4543554006968641,
+    "reference_accuracy": 0.4292682926829268,
+    "gain_pp": 2.508710801393728,
+    "ci95_pp": [
+      1.127247558581918,
+      3.7415142772285632
+    ],
+    "gained": 61,
+    "lost": 25,
+    "gain_bounds_if_truncated_outputs_resolved_pp": [
+      2.508710801393728,
+      2.508710801393728
+    ]
+  },
+  "paired_known": 837,
+  "gain_bounds_with_all_unresolved_pp": [
+    -38.1184668989547,
+    42.717770034843205
+  ],
+  "by_task": {
+    "car_rotation_classification": {
+      "n": 80,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 80
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 80
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 80,
+        "clusters": 20,
+        "accuracy": 0.6375,
+        "reference_accuracy": 0.6375,
+        "gain_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_known": 80,
+      "gain_bounds_with_all_unresolved_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "face_rotation_classification_own_perspective": {
+      "n": 94,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 94
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 94
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 94,
+        "clusters": 87,
+        "accuracy": 0.5106382978723404,
+        "reference_accuracy": 0.46808510638297873,
+        "gain_pp": 4.25531914893617,
+        "ci95_pp": [
+          1.0309278350515463,
+          8.695652173913043
+        ],
+        "gained": 4,
+        "lost": 0,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          4.25531914893617,
+          4.25531914893617
+        ]
+      },
+      "paired_known": 94,
+      "gain_bounds_with_all_unresolved_pp": [
+        4.25531914893617,
+        4.25531914893617
+      ]
+    },
+    "face_rotation_classification_viewer_perspective": {
+      "n": 70,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 70
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 70
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 70,
+        "clusters": 62,
+        "accuracy": 0.8714285714285714,
+        "reference_accuracy": 0.7285714285714285,
+        "gain_pp": 14.285714285714285,
+        "ci95_pp": [
+          5.631846635367761,
+          23.61293859649122
+        ],
+        "gained": 11,
+        "lost": 1,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          14.285714285714285,
+          14.285714285714285
+        ]
+      },
+      "paired_known": 70,
+      "gain_bounds_with_all_unresolved_pp": [
+        14.285714285714286,
+        14.285714285714286
+      ]
+    },
+    "infinigen_spatial_relation_grounding_far_near": {
+      "n": 152,
+      "scoring": {
+        "open_full": {
+          "needs_review": 135,
+          "exact_or_predefined_alias": 17
+        },
+        "open_mean": {
+          "needs_review": 135,
+          "exact_or_predefined_alias": 17
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 152,
+        "clusters": 77,
+        "accuracy": 0.07894736842105263,
+        "reference_accuracy": 0.06578947368421052,
+        "gain_pp": 1.3157894736842104,
+        "ci95_pp": [
+          0.0,
+          3.289473684210526
+        ],
+        "gained": 2,
+        "lost": 0,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          1.3157894736842104,
+          1.3157894736842104
+        ]
+      },
+      "paired_known": 15,
+      "gain_bounds_with_all_unresolved_pp": [
+        -87.5,
+        90.13157894736842
+      ]
+    },
+    "infinigen_spatial_relation_grounding_left_right": {
+      "n": 286,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 145,
+          "needs_review": 141
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 147,
+          "needs_review": 139
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 286,
+        "clusters": 74,
+        "accuracy": 0.4965034965034965,
+        "reference_accuracy": 0.479020979020979,
+        "gain_pp": 1.7482517482517483,
+        "ci95_pp": [
+          -0.35587188612099646,
+          3.9882586437156697
+        ],
+        "gained": 8,
+        "lost": 3,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          1.7482517482517483,
+          1.7482517482517483
+        ]
+      },
+      "paired_known": 138,
+      "gain_bounds_with_all_unresolved_pp": [
+        -47.55244755244755,
+        50.34965034965035
+      ]
+    },
+    "infinigen_spatial_relation_transformation_w_premise_back": {
+      "n": 33,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 32,
+          "needs_review": 1
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 32,
+          "needs_review": 1
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 33,
+        "clusters": 33,
+        "accuracy": 0.8787878787878788,
+        "reference_accuracy": 0.8484848484848485,
+        "gain_pp": 3.0303030303030303,
+        "ci95_pp": [
+          -9.090909090909092,
+          18.181818181818183
+        ],
+        "gained": 3,
+        "lost": 2,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          3.0303030303030303,
+          3.0303030303030303
+        ]
+      },
+      "paired_known": 32,
+      "gain_bounds_with_all_unresolved_pp": [
+        0.0,
+        6.0606060606060606
+      ]
+    },
+    "infinigen_spatial_relation_transformation_w_premise_left": {
+      "n": 58,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 56,
+          "needs_review": 2
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 56,
+          "needs_review": 2
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 58,
+        "clusters": 58,
+        "accuracy": 0.5344827586206896,
+        "reference_accuracy": 0.4482758620689655,
+        "gain_pp": 8.620689655172415,
+        "ci95_pp": [
+          -3.4482758620689653,
+          20.689655172413794
+        ],
+        "gained": 9,
+        "lost": 4,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          8.620689655172415,
+          8.620689655172415
+        ]
+      },
+      "paired_known": 56,
+      "gain_bounds_with_all_unresolved_pp": [
+        5.172413793103448,
+        12.068965517241379
+      ]
+    },
+    "infinigen_spatial_relation_transformation_w_premise_right": {
+      "n": 53,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 53
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 52,
+          "needs_review": 1
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 53,
+        "clusters": 53,
+        "accuracy": 0.6792452830188679,
+        "reference_accuracy": 0.660377358490566,
+        "gain_pp": 1.8867924528301887,
+        "ci95_pp": [
+          -11.320754716981131,
+          15.09433962264151
+        ],
+        "gained": 7,
+        "lost": 6,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          1.8867924528301887,
+          1.8867924528301887
+        ]
+      },
+      "paired_known": 52,
+      "gain_bounds_with_all_unresolved_pp": [
+        1.8867924528301887,
+        3.7735849056603774
+      ]
+    },
+    "infinigen_spatial_relation_transformation_wo_premise_back": {
+      "n": 36,
+      "scoring": {
+        "open_full": {
+          "needs_review": 30,
+          "exact_or_predefined_alias": 6
+        },
+        "open_mean": {
+          "needs_review": 30,
+          "exact_or_predefined_alias": 6
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 36,
+        "clusters": 36,
+        "accuracy": 0.08333333333333333,
+        "reference_accuracy": 0.05555555555555555,
+        "gain_pp": 2.7777777777777777,
+        "ci95_pp": [
+          -5.555555555555555,
+          13.88888888888889
+        ],
+        "gained": 2,
+        "lost": 1,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          2.7777777777777777,
+          2.7777777777777777
+        ]
+      },
+      "paired_known": 4,
+      "gain_bounds_with_all_unresolved_pp": [
+        -80.55555555555556,
+        86.11111111111111
+      ]
+    },
+    "infinigen_spatial_relation_transformation_wo_premise_left": {
+      "n": 58,
+      "scoring": {
+        "open_full": {
+          "needs_review": 51,
+          "exact_or_predefined_alias": 7
+        },
+        "open_mean": {
+          "needs_review": 51,
+          "exact_or_predefined_alias": 7
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 58,
+        "clusters": 58,
+        "accuracy": 0.05172413793103448,
+        "reference_accuracy": 0.034482758620689655,
+        "gain_pp": 1.7241379310344827,
+        "ci95_pp": [
+          0.0,
+          5.172413793103448
+        ],
+        "gained": 1,
+        "lost": 0,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          1.7241379310344827,
+          1.7241379310344827
+        ]
+      },
+      "paired_known": 6,
+      "gain_bounds_with_all_unresolved_pp": [
+        -86.20689655172414,
+        89.65517241379311
+      ]
+    },
+    "infinigen_spatial_relation_transformation_wo_premise_right": {
+      "n": 52,
+      "scoring": {
+        "open_full": {
+          "needs_review": 46,
+          "exact_or_predefined_alias": 6
+        },
+        "open_mean": {
+          "needs_review": 46,
+          "exact_or_predefined_alias": 6
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 52,
+        "clusters": 52,
+        "accuracy": 0.057692307692307696,
+        "reference_accuracy": 0.057692307692307696,
+        "gain_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_known": 6,
+      "gain_bounds_with_all_unresolved_pp": [
+        -88.46153846153847,
+        88.46153846153847
+      ]
+    },
+    "infinigen_spatial_relationship_dynamic_front_back": {
+      "n": 78,
+      "scoring": {
+        "open_full": {
+          "needs_review": 77,
+          "exact_or_predefined_alias": 1
+        },
+        "open_mean": {
+          "needs_review": 74,
+          "exact_or_predefined_alias": 4
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 78,
+        "clusters": 39,
+        "accuracy": 0.05128205128205128,
+        "reference_accuracy": 0.01282051282051282,
+        "gain_pp": 3.8461538461538463,
+        "ci95_pp": [
+          0.0,
+          7.6923076923076925
+        ],
+        "gained": 3,
+        "lost": 0,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          3.8461538461538463,
+          3.8461538461538463
+        ]
+      },
+      "paired_known": 1,
+      "gain_bounds_with_all_unresolved_pp": [
+        -94.87179487179488,
+        98.71794871794872
+      ]
+    },
+    "infinigen_spatial_relationship_dynamic_left_right": {
+      "n": 78,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 76,
+          "needs_review": 2
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 78
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 78,
+        "clusters": 39,
+        "accuracy": 0.9871794871794872,
+        "reference_accuracy": 0.9615384615384616,
+        "gain_pp": 2.564102564102564,
+        "ci95_pp": [
+          -2.5641025641025643,
+          7.6923076923076925
+        ],
+        "gained": 3,
+        "lost": 1,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          2.564102564102564,
+          2.564102564102564
+        ]
+      },
+      "paired_known": 76,
+      "gain_bounds_with_all_unresolved_pp": [
+        0.0,
+        2.5641025641025643
+      ]
+    },
+    "infinigen_spatial_relationship_front_behind": {
+      "n": 198,
+      "scoring": {
+        "open_full": {
+          "needs_review": 97,
+          "exact_or_predefined_alias": 101
+        },
+        "open_mean": {
+          "needs_review": 97,
+          "exact_or_predefined_alias": 101
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 198,
+        "clusters": 50,
+        "accuracy": 0.48484848484848486,
+        "reference_accuracy": 0.47474747474747475,
+        "gain_pp": 1.0101010101010102,
+        "ci95_pp": [
+          -1.5,
+          3.5362554112554063
+        ],
+        "gained": 4,
+        "lost": 2,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          1.0101010101010102,
+          1.0101010101010102
+        ]
+      },
+      "paired_known": 100,
+      "gain_bounds_with_all_unresolved_pp": [
+        -47.97979797979798,
+        50.0
+      ]
+    },
+    "object_rotation_classification_imagefirst": {
+      "n": 35,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 35
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 34,
+          "needs_review": 1
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 35,
+        "clusters": 35,
+        "accuracy": 0.45714285714285713,
+        "reference_accuracy": 0.42857142857142855,
+        "gain_pp": 2.857142857142857,
+        "ci95_pp": [
+          -5.714285714285714,
+          14.285714285714286
+        ],
+        "gained": 2,
+        "lost": 1,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          2.857142857142857,
+          2.857142857142857
+        ]
+      },
+      "paired_known": 34,
+      "gain_bounds_with_all_unresolved_pp": [
+        2.857142857142857,
+        5.714285714285714
+      ]
+    },
+    "object_rotation_classification_interleaved": {
+      "n": 47,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 46,
+          "needs_review": 1
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 47
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 47,
+        "clusters": 47,
+        "accuracy": 0.5106382978723404,
+        "reference_accuracy": 0.5531914893617021,
+        "gain_pp": -4.25531914893617,
+        "ci95_pp": [
+          -12.76595744680851,
+          4.25531914893617
+        ],
+        "gained": 1,
+        "lost": 3,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          -4.25531914893617,
+          -4.25531914893617
+        ]
+      },
+      "paired_known": 46,
+      "gain_bounds_with_all_unresolved_pp": [
+        -6.382978723404255,
+        -4.25531914893617
+      ]
+    },
+    "object_rotation_classification_textfirst": {
+      "n": 27,
+      "scoring": {
+        "open_full": {
+          "exact_or_predefined_alias": 27
+        },
+        "open_mean": {
+          "exact_or_predefined_alias": 27
+        }
+      },
+      "conservative_pair": {
+        "method": "open_mean",
+        "reference": "open_full",
+        "field": "strict_correct",
+        "n": 27,
+        "clusters": 27,
+        "accuracy": 0.5925925925925926,
+        "reference_accuracy": 0.5925925925925926,
+        "gain_pp": 0.0,
+        "ci95_pp": [
+          -11.11111111111111,
+          11.11111111111111
+        ],
+        "gained": 1,
+        "lost": 1,
+        "gain_bounds_if_truncated_outputs_resolved_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_known": 27,
+      "gain_bounds_with_all_unresolved_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

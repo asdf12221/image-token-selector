@@ -1,5 +1,7 @@
 # 评测结果
 
+主线实验的发布快照见[一步 Pre-IG 均值替换全量结果](../docs/reports/frozen-pre-ig-20261120/report.md)。逐题输出留在本地。
+
 | 位置 | 用途 |
 |---|---|
 | [object-region-spinbench-20261103/](object-region-spinbench-20261103/) | 问题驱动的关键物体定位、裁剪复核、区域 token 保留；与完整视觉和等预算随机/IG 对照，先验证再排队全量 |
