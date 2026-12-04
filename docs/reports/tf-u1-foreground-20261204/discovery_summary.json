@@ -1,0 +1,51 @@
+{
+  "mode": "discovery",
+  "n": 300,
+  "lambda": 0.5,
+  "gamma": 1.0,
+  "attention_layers": [
+    11,
+    15,
+    23,
+    27,
+    31
+  ],
+  "results": {
+    "Original": {
+      "correct": 209,
+      "accuracy_pct": 69.67,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "mean_margin": 1.5769,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    "A · Shrink": {
+      "correct": 209,
+      "accuracy_pct": 69.67,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        -2.67,
+        2.67
+      ],
+      "mean_margin": 1.5024,
+      "wrong_to_right": 9,
+      "right_to_wrong": 9
+    },
+    "B · Steer": {
+      "correct": 211,
+      "accuracy_pct": 70.33,
+      "delta_pp": 0.67,
+      "ci95_pp": [
+        -1.67,
+        3.0
+      ],
+      "mean_margin": 1.5395,
+      "wrong_to_right": 7,
+      "right_to_wrong": 5
+    }
+  }
+}

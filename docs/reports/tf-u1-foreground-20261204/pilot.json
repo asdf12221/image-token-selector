@@ -1,0 +1,4555 @@
+{
+  "lambda": 0.5,
+  "gamma": 1.0,
+  "attention_layers": [
+    11,
+    15,
+    23,
+    27,
+    31
+  ],
+  "cases": [
+    {
+      "index": 1516,
+      "task": "infinigen_spatial_relation_transformation_wo_premise_back",
+      "cohort": "rescued",
+      "swing": 0.892578,
+      "letters": [
+        "A",
+        "B"
+      ],
+      "gold": 0,
+      "foil": 1,
+      "predictions": [
+        1,
+        1,
+        0
+      ],
+      "methods": {
+        "Original": {
+          "logits": [
+            23.625,
+            24.25
+          ],
+          "prediction": "B",
+          "correct": false,
+          "margin": -0.625,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": -0.625,
+            "score_mean_baseline": -0.875,
+            "ig_sum": 6.755427837371826,
+            "completeness_residual": 6.505427837371826
+          }
+        },
+        "A · Shrink": {
+          "logits": [
+            23.25,
+            24.0
+          ],
+          "prediction": "B",
+          "correct": false,
+          "margin": -0.75,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": -0.75,
+            "score_mean_baseline": -0.875,
+            "ig_sum": 5.481622219085693,
+            "completeness_residual": 5.356622219085693
+          }
+        },
+        "B · Steer": {
+          "logits": [
+            23.5,
+            24.25
+          ],
+          "prediction": "B",
+          "correct": false,
+          "margin": -0.75,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": -0.75,
+            "score_mean_baseline": -0.875,
+            "ig_sum": 6.76131534576416,
+            "completeness_residual": 6.63631534576416
+          }
+        }
+      },
+      "images": [
+        {
+          "path": "images/infinigen_bd60423e04.png",
+          "role": "Image 1",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 44,
+            "foreground_border_fraction": 0.20454545454545456,
+            "foreground_corner_count": 0,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.8276899456977844
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.29266491532325745,
+              "attention": {
+                "11": {
+                  "total_mass": 0.009615758433938026,
+                  "foreground_mass": 0.0019198986701667309,
+                  "foreground_fraction": 0.19966170191764832
+                },
+                "15": {
+                  "total_mass": 0.0470651313662529,
+                  "foreground_mass": 0.00867647584527731,
+                  "foreground_fraction": 0.1843504011631012
+                },
+                "23": {
+                  "total_mass": 0.07271726429462433,
+                  "foreground_mass": 0.006900683976709843,
+                  "foreground_fraction": 0.09489746391773224
+                },
+                "27": {
+                  "total_mass": 0.04715651273727417,
+                  "foreground_mass": 0.008431261405348778,
+                  "foreground_fraction": 0.17879314720630646
+                },
+                "31": {
+                  "total_mass": 0.05259590968489647,
+                  "foreground_mass": 0.01602013409137726,
+                  "foreground_fraction": 0.3045889735221863
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.24962078034877777,
+              "attention": {
+                "11": {
+                  "total_mass": 0.009217553772032261,
+                  "foreground_mass": 0.0013746549375355244,
+                  "foreground_fraction": 0.14913445711135864
+                },
+                "15": {
+                  "total_mass": 0.04024915024638176,
+                  "foreground_mass": 0.009364704601466656,
+                  "foreground_fraction": 0.23266838490962982
+                },
+                "23": {
+                  "total_mass": 0.056196220219135284,
+                  "foreground_mass": 0.008747164160013199,
+                  "foreground_fraction": 0.1556539535522461
+                },
+                "27": {
+                  "total_mass": 0.040087610483169556,
+                  "foreground_mass": 0.011384963989257812,
+                  "foreground_fraction": 0.28400206565856934
+                },
+                "31": {
+                  "total_mass": 0.05195130035281181,
+                  "foreground_mass": 0.019413182511925697,
+                  "foreground_fraction": 0.37368038296699524
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.3543297350406647,
+              "attention": {
+                "11": {
+                  "total_mass": 0.006928977556526661,
+                  "foreground_mass": 0.0019313530065119267,
+                  "foreground_fraction": 0.2787356376647949
+                },
+                "15": {
+                  "total_mass": 0.03649800270795822,
+                  "foreground_mass": 0.009040811099112034,
+                  "foreground_fraction": 0.24770700931549072
+                },
+                "23": {
+                  "total_mass": 0.04262701794505119,
+                  "foreground_mass": 0.007545336149632931,
+                  "foreground_fraction": 0.17700830101966858
+                },
+                "27": {
+                  "total_mass": 0.02916703186929226,
+                  "foreground_mass": 0.008944611996412277,
+                  "foreground_fraction": 0.30666857957839966
+                },
+                "31": {
+                  "total_mass": 0.042794205248355865,
+                  "foreground_mass": 0.017061537131667137,
+                  "foreground_fraction": 0.39868801832199097
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1490,
+      "task": "infinigen_spatial_relation_transformation_wo_premise_back",
+      "cohort": "harmed",
+      "swing": 1.057617,
+      "letters": [
+        "A",
+        "B"
+      ],
+      "gold": 1,
+      "foil": 0,
+      "predictions": [
+        1,
+        1,
+        0
+      ],
+      "methods": {
+        "Original": {
+          "logits": [
+            22.25,
+            23.125
+          ],
+          "prediction": "B",
+          "correct": true,
+          "margin": 0.875,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": 0.875,
+            "score_mean_baseline": 0.875,
+            "ig_sum": -0.6839354038238525,
+            "completeness_residual": -0.6839354038238525
+          }
+        },
+        "A · Shrink": {
+          "logits": [
+            22.0,
+            23.25
+          ],
+          "prediction": "B",
+          "correct": true,
+          "margin": 1.25,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": 1.25,
+            "score_mean_baseline": 0.875,
+            "ig_sum": -0.564495861530304,
+            "completeness_residual": -0.939495861530304
+          }
+        },
+        "B · Steer": {
+          "logits": [
+            22.125,
+            23.0
+          ],
+          "prediction": "B",
+          "correct": true,
+          "margin": 0.875,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": 0.875,
+            "score_mean_baseline": 0.875,
+            "ig_sum": -9.849489212036133,
+            "completeness_residual": -9.849489212036133
+          }
+        }
+      },
+      "images": [
+        {
+          "path": "images/infinigen_f78f2d931f.png",
+          "role": "Image 1",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 44,
+            "foreground_border_fraction": 0.45454545454545453,
+            "foreground_corner_count": 2,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.8714659810066223
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.1651095449924469,
+              "attention": {
+                "11": {
+                  "total_mass": 0.012943561188876629,
+                  "foreground_mass": 0.003443037625402212,
+                  "foreground_fraction": 0.26600387692451477
+                },
+                "15": {
+                  "total_mass": 0.05157487094402313,
+                  "foreground_mass": 0.01192021369934082,
+                  "foreground_fraction": 0.23112444579601288
+                },
+                "23": {
+                  "total_mass": 0.07794970273971558,
+                  "foreground_mass": 0.028471607714891434,
+                  "foreground_fraction": 0.365256130695343
+                },
+                "27": {
+                  "total_mass": 0.06386049091815948,
+                  "foreground_mass": 0.019915562123060226,
+                  "foreground_fraction": 0.31186047196388245
+                },
+                "31": {
+                  "total_mass": 0.057470548897981644,
+                  "foreground_mass": 0.01931990310549736,
+                  "foreground_fraction": 0.336170494556427
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.061347004026174545,
+              "attention": {
+                "11": {
+                  "total_mass": 0.011852996423840523,
+                  "foreground_mass": 0.0033654437866061926,
+                  "foreground_fraction": 0.2839319109916687
+                },
+                "15": {
+                  "total_mass": 0.045079559087753296,
+                  "foreground_mass": 0.014292988926172256,
+                  "foreground_fraction": 0.3170614242553711
+                },
+                "23": {
+                  "total_mass": 0.0666787326335907,
+                  "foreground_mass": 0.03395037353038788,
+                  "foreground_fraction": 0.5091634392738342
+                },
+                "27": {
+                  "total_mass": 0.052490200847387314,
+                  "foreground_mass": 0.024499312043190002,
+                  "foreground_fraction": 0.4667406678199768
+                },
+                "31": {
+                  "total_mass": 0.052602872252464294,
+                  "foreground_mass": 0.022998575121164322,
+                  "foreground_fraction": 0.43721139430999756
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.34593841433525085,
+              "attention": {
+                "11": {
+                  "total_mass": 0.009802295826375484,
+                  "foreground_mass": 0.0034848591312766075,
+                  "foreground_fraction": 0.3555145859718323
+                },
+                "15": {
+                  "total_mass": 0.04059536010026932,
+                  "foreground_mass": 0.012303069233894348,
+                  "foreground_fraction": 0.3030658960342407
+                },
+                "23": {
+                  "total_mass": 0.06289759278297424,
+                  "foreground_mass": 0.031065579503774643,
+                  "foreground_fraction": 0.49390730261802673
+                },
+                "27": {
+                  "total_mass": 0.046530142426490784,
+                  "foreground_mass": 0.021019667387008667,
+                  "foreground_fraction": 0.4517430365085602
+                },
+                "31": {
+                  "total_mass": 0.04544858634471893,
+                  "foreground_mass": 0.019503867253661156,
+                  "foreground_fraction": 0.4291413426399231
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "index": 751,
+      "task": "infinigen_rotation_selection_left_partial_occlusion",
+      "cohort": "rescued",
+      "swing": 0.796875,
+      "letters": [
+        "A",
+        "B",
+        "C"
+      ],
+      "gold": 1,
+      "foil": 0,
+      "predictions": [
+        0,
+        2,
+        1
+      ],
+      "methods": {
+        "Original": {
+          "logits": [
+            22.75,
+            22.375,
+            21.75
+          ],
+          "prediction": "A",
+          "correct": false,
+          "margin": -0.375,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": -0.375,
+            "score_mean_baseline": -0.625,
+            "ig_sum": -13.127715468406677,
+            "completeness_residual": -13.377715468406677
+          }
+        },
+        "A · Shrink": {
+          "logits": [
+            22.375,
+            22.125,
+            22.125
+          ],
+          "prediction": "A",
+          "correct": false,
+          "margin": -0.25,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": -0.25,
+            "score_mean_baseline": -0.625,
+            "ig_sum": -3.9768415689468384,
+            "completeness_residual": -4.351841568946838
+          }
+        },
+        "B · Steer": {
+          "logits": [
+            22.75,
+            22.25,
+            21.625
+          ],
+          "prediction": "A",
+          "correct": false,
+          "margin": -0.5,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": -0.5,
+            "score_mean_baseline": -0.75,
+            "ig_sum": -11.046819388866425,
+            "completeness_residual": -11.296819388866425
+          }
+        }
+      },
+      "images": [
+        {
+          "path": "images/infinigen_e8e8c889a1.png",
+          "role": "Reference",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 44,
+            "foreground_border_fraction": 0.2727272727272727,
+            "foreground_corner_count": 0,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.8928319811820984
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.16910552978515625,
+              "attention": {
+                "11": {
+                  "total_mass": 0.009958827868103981,
+                  "foreground_mass": 0.002638264326378703,
+                  "foreground_fraction": 0.26491716504096985
+                },
+                "15": {
+                  "total_mass": 0.012178695760667324,
+                  "foreground_mass": 0.003167979884892702,
+                  "foreground_fraction": 0.26012471318244934
+                },
+                "23": {
+                  "total_mass": 0.01788340136408806,
+                  "foreground_mass": 0.0076204268261790276,
+                  "foreground_fraction": 0.42611730098724365
+                },
+                "27": {
+                  "total_mass": 0.011583777144551277,
+                  "foreground_mass": 0.004341118037700653,
+                  "foreground_fraction": 0.37475842237472534
+                },
+                "31": {
+                  "total_mass": 0.014369391836225986,
+                  "foreground_mass": 0.005423603113740683,
+                  "foreground_fraction": 0.3774413764476776
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.06831458956003189,
+              "attention": {
+                "11": {
+                  "total_mass": 0.013910071924328804,
+                  "foreground_mass": 0.0018510769587010145,
+                  "foreground_fraction": 0.1330745816230774
+                },
+                "15": {
+                  "total_mass": 0.009671437554061413,
+                  "foreground_mass": 0.0015791690675541759,
+                  "foreground_fraction": 0.16328172385692596
+                },
+                "23": {
+                  "total_mass": 0.01940935105085373,
+                  "foreground_mass": 0.006022248882800341,
+                  "foreground_fraction": 0.3102756440639496
+                },
+                "27": {
+                  "total_mass": 0.01247236505150795,
+                  "foreground_mass": 0.00539986789226532,
+                  "foreground_fraction": 0.4329465925693512
+                },
+                "31": {
+                  "total_mass": 0.013981153257191181,
+                  "foreground_mass": 0.0069271232932806015,
+                  "foreground_fraction": 0.49546152353286743
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.14668673276901245,
+              "attention": {
+                "11": {
+                  "total_mass": 0.008488625288009644,
+                  "foreground_mass": 0.0026784867513924837,
+                  "foreground_fraction": 0.31553834676742554
+                },
+                "15": {
+                  "total_mass": 0.010647343471646309,
+                  "foreground_mass": 0.0032784680370241404,
+                  "foreground_fraction": 0.3079141676425934
+                },
+                "23": {
+                  "total_mass": 0.016008827835321426,
+                  "foreground_mass": 0.008030246943235397,
+                  "foreground_fraction": 0.5016136765480042
+                },
+                "27": {
+                  "total_mass": 0.010245311073958874,
+                  "foreground_mass": 0.004734479356557131,
+                  "foreground_fraction": 0.46211183071136475
+                },
+                "31": {
+                  "total_mass": 0.012751788832247257,
+                  "foreground_mass": 0.005812607705593109,
+                  "foreground_fraction": 0.45582684874534607
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "path": "images/infinigen_f564252425.png",
+          "role": "Option A",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 44,
+            "foreground_border_fraction": 0.20454545454545456,
+            "foreground_corner_count": 0,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.8882787227630615
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.2498917132616043,
+              "attention": {
+                "11": {
+                  "total_mass": 0.004453320521861315,
+                  "foreground_mass": 0.0006688196444883943,
+                  "foreground_fraction": 0.1501844823360443
+                },
+                "15": {
+                  "total_mass": 0.008777028881013393,
+                  "foreground_mass": 0.0005463236011564732,
+                  "foreground_fraction": 0.062244709581136703
+                },
+                "23": {
+                  "total_mass": 0.01210121251642704,
+                  "foreground_mass": 0.0022362275049090385,
+                  "foreground_fraction": 0.18479366600513458
+                },
+                "27": {
+                  "total_mass": 0.00679126987233758,
+                  "foreground_mass": 0.0015735968481749296,
+                  "foreground_fraction": 0.23170877993106842
+                },
+                "31": {
+                  "total_mass": 0.008899090811610222,
+                  "foreground_mass": 0.0026569999754428864,
+                  "foreground_fraction": 0.29856982827186584
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.08030836284160614,
+              "attention": {
+                "11": {
+                  "total_mass": 0.00518070301041007,
+                  "foreground_mass": 0.000752699445001781,
+                  "foreground_fraction": 0.14528904855251312
+                },
+                "15": {
+                  "total_mass": 0.006845731288194656,
+                  "foreground_mass": 0.0006773063214495778,
+                  "foreground_fraction": 0.09893848747015
+                },
+                "23": {
+                  "total_mass": 0.01474058348685503,
+                  "foreground_mass": 0.0037425928749144077,
+                  "foreground_fraction": 0.25389719009399414
+                },
+                "27": {
+                  "total_mass": 0.0093654440715909,
+                  "foreground_mass": 0.002879252191632986,
+                  "foreground_fraction": 0.3074336051940918
+                },
+                "31": {
+                  "total_mass": 0.00931980274617672,
+                  "foreground_mass": 0.003015290480107069,
+                  "foreground_fraction": 0.32353585958480835
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.21502812206745148,
+              "attention": {
+                "11": {
+                  "total_mass": 0.0028489879332482815,
+                  "foreground_mass": 0.0006796965608373284,
+                  "foreground_fraction": 0.23857474327087402
+                },
+                "15": {
+                  "total_mass": 0.006412722636014223,
+                  "foreground_mass": 0.0005691273836418986,
+                  "foreground_fraction": 0.0887497290968895
+                },
+                "23": {
+                  "total_mass": 0.008063807152211666,
+                  "foreground_mass": 0.0024535562843084335,
+                  "foreground_fraction": 0.3042677342891693
+                },
+                "27": {
+                  "total_mass": 0.0051094782538712025,
+                  "foreground_mass": 0.0017579258419573307,
+                  "foreground_fraction": 0.34405192732810974
+                },
+                "31": {
+                  "total_mass": 0.007098668720573187,
+                  "foreground_mass": 0.0029860842041671276,
+                  "foreground_fraction": 0.4206541180610657
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "path": "images/infinigen_5b406d8703.png",
+          "role": "Option B",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 44,
+            "foreground_border_fraction": 0.4772727272727273,
+            "foreground_corner_count": 1,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.7354586720466614
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.16243529319763184,
+              "attention": {
+                "11": {
+                  "total_mass": 0.005498148966580629,
+                  "foreground_mass": 0.0038885476533323526,
+                  "foreground_fraction": 0.7072466611862183
+                },
+                "15": {
+                  "total_mass": 0.01315636932849884,
+                  "foreground_mass": 0.007687598932534456,
+                  "foreground_fraction": 0.5843252539634705
+                },
+                "23": {
+                  "total_mass": 0.009579814970493317,
+                  "foreground_mass": 0.0061849127523601055,
+                  "foreground_fraction": 0.6456192135810852
+                },
+                "27": {
+                  "total_mass": 0.009558575227856636,
+                  "foreground_mass": 0.0073334514163434505,
+                  "foreground_fraction": 0.7672117948532104
+                },
+                "31": {
+                  "total_mass": 0.009654343128204346,
+                  "foreground_mass": 0.0071568782441318035,
+                  "foreground_fraction": 0.74131178855896
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.0587071068584919,
+              "attention": {
+                "11": {
+                  "total_mass": 0.008857299573719501,
+                  "foreground_mass": 0.004758330527693033,
+                  "foreground_fraction": 0.537221372127533
+                },
+                "15": {
+                  "total_mass": 0.01080735120922327,
+                  "foreground_mass": 0.006325221620500088,
+                  "foreground_fraction": 0.5852702856063843
+                },
+                "23": {
+                  "total_mass": 0.01107698492705822,
+                  "foreground_mass": 0.005983178969472647,
+                  "foreground_fraction": 0.5401450991630554
+                },
+                "27": {
+                  "total_mass": 0.011626966297626495,
+                  "foreground_mass": 0.009233416058123112,
+                  "foreground_fraction": 0.7941380143165588
+                },
+                "31": {
+                  "total_mass": 0.012855779379606247,
+                  "foreground_mass": 0.010473119094967842,
+                  "foreground_fraction": 0.8146623373031616
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.1744837909936905,
+              "attention": {
+                "11": {
+                  "total_mass": 0.004755240865051746,
+                  "foreground_mass": 0.003935185726732016,
+                  "foreground_fraction": 0.8275470733642578
+                },
+                "15": {
+                  "total_mass": 0.011140305548906326,
+                  "foreground_mass": 0.00798790529370308,
+                  "foreground_fraction": 0.717027485370636
+                },
+                "23": {
+                  "total_mass": 0.008072393015027046,
+                  "foreground_mass": 0.006326774600893259,
+                  "foreground_fraction": 0.7837545275688171
+                },
+                "27": {
+                  "total_mass": 0.00858218502253294,
+                  "foreground_mass": 0.0073885321617126465,
+                  "foreground_fraction": 0.8609150648117065
+                },
+                "31": {
+                  "total_mass": 0.00873648189008236,
+                  "foreground_mass": 0.007417932152748108,
+                  "foreground_fraction": 0.849075436592102
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "path": "images/infinigen_ebce90272d.png",
+          "role": "Option C",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 44,
+            "foreground_border_fraction": 0.25,
+            "foreground_corner_count": 0,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.831437349319458
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.1885548084974289,
+              "attention": {
+                "11": {
+                  "total_mass": 0.00813975464552641,
+                  "foreground_mass": 0.001521100988611579,
+                  "foreground_fraction": 0.18687307834625244
+                },
+                "15": {
+                  "total_mass": 0.011820328421890736,
+                  "foreground_mass": 0.0013565744739025831,
+                  "foreground_fraction": 0.11476622521877289
+                },
+                "23": {
+                  "total_mass": 0.02023088000714779,
+                  "foreground_mass": 0.0034991425927728415,
+                  "foreground_fraction": 0.17296047508716583
+                },
+                "27": {
+                  "total_mass": 0.012520256452262402,
+                  "foreground_mass": 0.0018148478120565414,
+                  "foreground_fraction": 0.1449529230594635
+                },
+                "31": {
+                  "total_mass": 0.014754429459571838,
+                  "foreground_mass": 0.002349629532545805,
+                  "foreground_fraction": 0.15924909710884094
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.1040174588561058,
+              "attention": {
+                "11": {
+                  "total_mass": 0.004478309769183397,
+                  "foreground_mass": 0.0011932752095162868,
+                  "foreground_fraction": 0.26645660400390625
+                },
+                "15": {
+                  "total_mass": 0.008295194245874882,
+                  "foreground_mass": 0.0029146396555006504,
+                  "foreground_fraction": 0.3513648509979248
+                },
+                "23": {
+                  "total_mass": 0.013355908915400505,
+                  "foreground_mass": 0.0051566194742918015,
+                  "foreground_fraction": 0.38609275221824646
+                },
+                "27": {
+                  "total_mass": 0.008738970384001732,
+                  "foreground_mass": 0.0037341476418077946,
+                  "foreground_fraction": 0.42729833722114563
+                },
+                "31": {
+                  "total_mass": 0.007647324353456497,
+                  "foreground_mass": 0.0033851840998977423,
+                  "foreground_fraction": 0.4426625370979309
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.21187253296375275,
+              "attention": {
+                "11": {
+                  "total_mass": 0.00475713238120079,
+                  "foreground_mass": 0.001542678801342845,
+                  "foreground_fraction": 0.3242875635623932
+                },
+                "15": {
+                  "total_mass": 0.007146704476326704,
+                  "foreground_mass": 0.0014868526486679912,
+                  "foreground_fraction": 0.2080473154783249
+                },
+                "23": {
+                  "total_mass": 0.011933790519833565,
+                  "foreground_mass": 0.003870324231684208,
+                  "foreground_fraction": 0.3243164122104645
+                },
+                "27": {
+                  "total_mass": 0.0073626842349767685,
+                  "foreground_mass": 0.002014618366956711,
+                  "foreground_fraction": 0.27362552285194397
+                },
+                "31": {
+                  "total_mass": 0.008454565890133381,
+                  "foreground_mass": 0.0025013061240315437,
+                  "foreground_fraction": 0.2958526909351349
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2599,
+      "task": "car_mental_rotation",
+      "cohort": "harmed",
+      "swing": 2.436096,
+      "letters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "gold": 0,
+      "foil": 3,
+      "predictions": [
+        0,
+        3,
+        3
+      ],
+      "methods": {
+        "Original": {
+          "logits": [
+            24.0,
+            20.625,
+            20.875,
+            23.875
+          ],
+          "prediction": "A",
+          "correct": true,
+          "margin": 0.125,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": 0.125,
+            "score_mean_baseline": 4.25,
+            "ig_sum": 9.20164942741394,
+            "completeness_residual": 13.32664942741394
+          }
+        },
+        "A · Shrink": {
+          "logits": [
+            23.875,
+            23.125,
+            19.625,
+            23.0
+          ],
+          "prediction": "A",
+          "correct": true,
+          "margin": 0.75,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": 0.875,
+            "score_mean_baseline": 4.25,
+            "ig_sum": -1.0033841133117676,
+            "completeness_residual": 2.3716158866882324
+          }
+        },
+        "B · Steer": {
+          "logits": [
+            24.125,
+            20.5,
+            20.75,
+            23.625
+          ],
+          "prediction": "A",
+          "correct": true,
+          "margin": 0.5,
+          "fixed_margin_ig": {
+            "steps": 1,
+            "score_original": 0.5,
+            "score_mean_baseline": 4.25,
+            "ig_sum": -34.731640219688416,
+            "completeness_residual": -30.981640219688416
+          }
+        }
+      },
+      "images": [
+        {
+          "path": "images/cars_rotation_7092a8b3f9.jpg",
+          "role": "Reference",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 76,
+            "foreground_border_fraction": 0.3684210526315789,
+            "foreground_corner_count": 3,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.8459898233413696
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.13692070543766022,
+              "attention": {
+                "11": {
+                  "total_mass": 0.01659075915813446,
+                  "foreground_mass": 0.005448687821626663,
+                  "foreground_fraction": 0.328417032957077
+                },
+                "15": {
+                  "total_mass": 0.03959361091256142,
+                  "foreground_mass": 0.0162876695394516,
+                  "foreground_fraction": 0.4113711714744568
+                },
+                "23": {
+                  "total_mass": 0.04707615077495575,
+                  "foreground_mass": 0.025073423981666565,
+                  "foreground_fraction": 0.5326141715049744
+                },
+                "27": {
+                  "total_mass": 0.021258369088172913,
+                  "foreground_mass": 0.009219891391694546,
+                  "foreground_fraction": 0.4337064325809479
+                },
+                "31": {
+                  "total_mass": 0.05185980349779129,
+                  "foreground_mass": 0.022991331294178963,
+                  "foreground_fraction": 0.44333624839782715
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.08552436530590057,
+              "attention": {
+                "11": {
+                  "total_mass": 0.01514463685452938,
+                  "foreground_mass": 0.005460889078676701,
+                  "foreground_fraction": 0.3605823814868927
+                },
+                "15": {
+                  "total_mass": 0.03562694415450096,
+                  "foreground_mass": 0.01496429555118084,
+                  "foreground_fraction": 0.4200274646282196
+                },
+                "23": {
+                  "total_mass": 0.054518118500709534,
+                  "foreground_mass": 0.02777797542512417,
+                  "foreground_fraction": 0.5095182061195374
+                },
+                "27": {
+                  "total_mass": 0.020093731582164764,
+                  "foreground_mass": 0.009129918180406094,
+                  "foreground_fraction": 0.4543664753437042
+                },
+                "31": {
+                  "total_mass": 0.05532393231987953,
+                  "foreground_mass": 0.025789719074964523,
+                  "foreground_fraction": 0.4661584496498108
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.2936689257621765,
+              "attention": {
+                "11": {
+                  "total_mass": 0.012177294120192528,
+                  "foreground_mass": 0.005700903479009867,
+                  "foreground_fraction": 0.468158483505249
+                },
+                "15": {
+                  "total_mass": 0.03184838965535164,
+                  "foreground_mass": 0.01717212237417698,
+                  "foreground_fraction": 0.5391833782196045
+                },
+                "23": {
+                  "total_mass": 0.04267093911767006,
+                  "foreground_mass": 0.025795316323637962,
+                  "foreground_fraction": 0.6045172214508057
+                },
+                "27": {
+                  "total_mass": 0.01797613687813282,
+                  "foreground_mass": 0.00914603378623724,
+                  "foreground_fraction": 0.5087875127792358
+                },
+                "31": {
+                  "total_mass": 0.04550682008266449,
+                  "foreground_mass": 0.024275803938508034,
+                  "foreground_fraction": 0.533454179763794
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "path": "images/cars_rotation_403858f8b0.jpg",
+          "role": "Option A",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 76,
+            "foreground_border_fraction": 0.17105263157894737,
+            "foreground_corner_count": 0,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.6897736191749573
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.44371259212493896,
+              "attention": {
+                "11": {
+                  "total_mass": 0.014032062143087387,
+                  "foreground_mass": 0.0031912042759358883,
+                  "foreground_fraction": 0.2274223268032074
+                },
+                "15": {
+                  "total_mass": 0.037282295525074005,
+                  "foreground_mass": 0.011066935956478119,
+                  "foreground_fraction": 0.2968415915966034
+                },
+                "23": {
+                  "total_mass": 0.06009481102228165,
+                  "foreground_mass": 0.024797601625323296,
+                  "foreground_fraction": 0.412641316652298
+                },
+                "27": {
+                  "total_mass": 0.02247682213783264,
+                  "foreground_mass": 0.01025795191526413,
+                  "foreground_fraction": 0.45637911558151245
+                },
+                "31": {
+                  "total_mass": 0.031052162870764732,
+                  "foreground_mass": 0.011674992740154266,
+                  "foreground_fraction": 0.375980019569397
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.23552383482456207,
+              "attention": {
+                "11": {
+                  "total_mass": 0.012838535010814667,
+                  "foreground_mass": 0.003637125249952078,
+                  "foreground_fraction": 0.2832975387573242
+                },
+                "15": {
+                  "total_mass": 0.037028081715106964,
+                  "foreground_mass": 0.009609214961528778,
+                  "foreground_fraction": 0.2595115602016449
+                },
+                "23": {
+                  "total_mass": 0.0737306997179985,
+                  "foreground_mass": 0.012123996391892433,
+                  "foreground_fraction": 0.1644362062215805
+                },
+                "27": {
+                  "total_mass": 0.021273192018270493,
+                  "foreground_mass": 0.005109178833663464,
+                  "foreground_fraction": 0.24016982316970825
+                },
+                "31": {
+                  "total_mass": 0.03288654983043671,
+                  "foreground_mass": 0.011067284271121025,
+                  "foreground_fraction": 0.3365291953086853
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.43382179737091064,
+              "attention": {
+                "11": {
+                  "total_mass": 0.00875791721045971,
+                  "foreground_mass": 0.00334254652261734,
+                  "foreground_fraction": 0.38165998458862305
+                },
+                "15": {
+                  "total_mass": 0.027740612626075745,
+                  "foreground_mass": 0.012361710891127586,
+                  "foreground_fraction": 0.44561779499053955
+                },
+                "23": {
+                  "total_mass": 0.0437510684132576,
+                  "foreground_mass": 0.02488851547241211,
+                  "foreground_fraction": 0.5688664317131042
+                },
+                "27": {
+                  "total_mass": 0.017313305288553238,
+                  "foreground_mass": 0.010095768608152866,
+                  "foreground_fraction": 0.5831219553947449
+                },
+                "31": {
+                  "total_mass": 0.02440931834280491,
+                  "foreground_mass": 0.01250353641808033,
+                  "foreground_fraction": 0.5122444033622742
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "path": "images/cars_rotation_b8d628d35e.jpg",
+          "role": "Option B",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 76,
+            "foreground_border_fraction": 0.2631578947368421,
+            "foreground_corner_count": 0,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.6676405668258667
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.5814316272735596,
+              "attention": {
+                "11": {
+                  "total_mass": 0.012279530055820942,
+                  "foreground_mass": 0.0013121261727064848,
+                  "foreground_fraction": 0.10685475170612335
+                },
+                "15": {
+                  "total_mass": 0.02739545702934265,
+                  "foreground_mass": 0.00515245646238327,
+                  "foreground_fraction": 0.18807703256607056
+                },
+                "23": {
+                  "total_mass": 0.027940060943365097,
+                  "foreground_mass": 0.004820836707949638,
+                  "foreground_fraction": 0.17254209518432617
+                },
+                "27": {
+                  "total_mass": 0.011900380253791809,
+                  "foreground_mass": 0.0025718514807522297,
+                  "foreground_fraction": 0.2161150723695755
+                },
+                "31": {
+                  "total_mass": 0.013750758953392506,
+                  "foreground_mass": 0.004580744542181492,
+                  "foreground_fraction": 0.33312666416168213
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.29368856549263,
+              "attention": {
+                "11": {
+                  "total_mass": 0.013608557172119617,
+                  "foreground_mass": 0.002438553608953953,
+                  "foreground_fraction": 0.1791926622390747
+                },
+                "15": {
+                  "total_mass": 0.034598711878061295,
+                  "foreground_mass": 0.008218063972890377,
+                  "foreground_fraction": 0.23752513527870178
+                },
+                "23": {
+                  "total_mass": 0.04834623262286186,
+                  "foreground_mass": 0.004582303576171398,
+                  "foreground_fraction": 0.09478098899126053
+                },
+                "27": {
+                  "total_mass": 0.03307982534170151,
+                  "foreground_mass": 0.0026188185438513756,
+                  "foreground_fraction": 0.07916663587093353
+                },
+                "31": {
+                  "total_mass": 0.02363978512585163,
+                  "foreground_mass": 0.004524616990238428,
+                  "foreground_fraction": 0.19139839708805084
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.5954340696334839,
+              "attention": {
+                "11": {
+                  "total_mass": 0.00645073689520359,
+                  "foreground_mass": 0.001367813441902399,
+                  "foreground_fraction": 0.21203987300395966
+                },
+                "15": {
+                  "total_mass": 0.018133454024791718,
+                  "foreground_mass": 0.005556803196668625,
+                  "foreground_fraction": 0.3064393103122711
+                },
+                "23": {
+                  "total_mass": 0.02176794968545437,
+                  "foreground_mass": 0.00525145698338747,
+                  "foreground_fraction": 0.24124720692634583
+                },
+                "27": {
+                  "total_mass": 0.008351126685738564,
+                  "foreground_mass": 0.0025192408356815577,
+                  "foreground_fraction": 0.301664799451828
+                },
+                "31": {
+                  "total_mass": 0.010163668543100357,
+                  "foreground_mass": 0.004743603523820639,
+                  "foreground_fraction": 0.4667215943336487
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "path": "images/cars_rotation_702bd5c329.jpg",
+          "role": "Option C",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 76,
+            "foreground_border_fraction": 0.4605263157894737,
+            "foreground_corner_count": 2,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.8098703026771545
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.43700429797172546,
+              "attention": {
+                "11": {
+                  "total_mass": 0.007005971856415272,
+                  "foreground_mass": 0.0017967307940125465,
+                  "foreground_fraction": 0.25645703077316284
+                },
+                "15": {
+                  "total_mass": 0.01891576498746872,
+                  "foreground_mass": 0.0069939265958964825,
+                  "foreground_fraction": 0.3697406053543091
+                },
+                "23": {
+                  "total_mass": 0.015126276761293411,
+                  "foreground_mass": 0.008160877972841263,
+                  "foreground_fraction": 0.5395166277885437
+                },
+                "27": {
+                  "total_mass": 0.008063273504376411,
+                  "foreground_mass": 0.00432427367195487,
+                  "foreground_fraction": 0.536292552947998
+                },
+                "31": {
+                  "total_mass": 0.0146622434258461,
+                  "foreground_mass": 0.008474430069327354,
+                  "foreground_fraction": 0.5779763460159302
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.24708405137062073,
+              "attention": {
+                "11": {
+                  "total_mass": 0.010483309626579285,
+                  "foreground_mass": 0.001716937986202538,
+                  "foreground_fraction": 0.16377824544906616
+                },
+                "15": {
+                  "total_mass": 0.028174541890621185,
+                  "foreground_mass": 0.007411342114210129,
+                  "foreground_fraction": 0.26305103302001953
+                },
+                "23": {
+                  "total_mass": 0.04629731923341751,
+                  "foreground_mass": 0.007549990899860859,
+                  "foreground_fraction": 0.16307620704174042
+                },
+                "27": {
+                  "total_mass": 0.026728631928563118,
+                  "foreground_mass": 0.0037233466282486916,
+                  "foreground_fraction": 0.13930180668830872
+                },
+                "31": {
+                  "total_mass": 0.022414498031139374,
+                  "foreground_mass": 0.007705095689743757,
+                  "foreground_fraction": 0.34375500679016113
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 2.594386577606201,
+              "attention": {
+                "11": {
+                  "total_mass": 0.00419957609847188,
+                  "foreground_mass": 0.0018840718548744917,
+                  "foreground_fraction": 0.4486338198184967
+                },
+                "15": {
+                  "total_mass": 0.015146015211939812,
+                  "foreground_mass": 0.008092030882835388,
+                  "foreground_fraction": 0.5342679619789124
+                },
+                "23": {
+                  "total_mass": 0.013470993377268314,
+                  "foreground_mass": 0.008609624579548836,
+                  "foreground_fraction": 0.6391232013702393
+                },
+                "27": {
+                  "total_mass": 0.006413410883396864,
+                  "foreground_mass": 0.004335610195994377,
+                  "foreground_fraction": 0.6760225296020508
+                },
+                "31": {
+                  "total_mass": 0.012440146878361702,
+                  "foreground_mass": 0.008990769274532795,
+                  "foreground_fraction": 0.7227221131324768
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "path": "images/cars_rotation_d0770c355a.jpg",
+          "role": "Option D",
+          "orientation": {
+            "resolved": true,
+            "border_patches": 76,
+            "foreground_border_fraction": 0.19736842105263158,
+            "foreground_corner_count": 1,
+            "foreground_area_fraction": 0.5,
+            "u1_energy_fraction": 0.8488307595252991
+          },
+          "metrics": {
+            "Original": {
+              "top_background_ig_roughness": 0.5654592514038086,
+              "attention": {
+                "11": {
+                  "total_mass": 0.010213655419647694,
+                  "foreground_mass": 0.0007185186259448528,
+                  "foreground_fraction": 0.07034882158041
+                },
+                "15": {
+                  "total_mass": 0.02599550411105156,
+                  "foreground_mass": 0.0023905024863779545,
+                  "foreground_fraction": 0.09195830672979355
+                },
+                "23": {
+                  "total_mass": 0.06181454658508301,
+                  "foreground_mass": 0.007548877969384193,
+                  "foreground_fraction": 0.12212138622999191
+                },
+                "27": {
+                  "total_mass": 0.045992009341716766,
+                  "foreground_mass": 0.005269836634397507,
+                  "foreground_fraction": 0.11458157002925873
+                },
+                "31": {
+                  "total_mass": 0.0214055348187685,
+                  "foreground_mass": 0.002825674135237932,
+                  "foreground_fraction": 0.1320067048072815
+                }
+              }
+            },
+            "A · Shrink": {
+              "top_background_ig_roughness": 0.3734484314918518,
+              "attention": {
+                "11": {
+                  "total_mass": 0.019078196957707405,
+                  "foreground_mass": 0.0006710909656248987,
+                  "foreground_fraction": 0.035175807774066925
+                },
+                "15": {
+                  "total_mass": 0.026017986238002777,
+                  "foreground_mass": 0.002327856607735157,
+                  "foreground_fraction": 0.08947104960680008
+                },
+                "23": {
+                  "total_mass": 0.0386648029088974,
+                  "foreground_mass": 0.010020709596574306,
+                  "foreground_fraction": 0.2591687738895416
+                },
+                "27": {
+                  "total_mass": 0.01995972916483879,
+                  "foreground_mass": 0.00188479817006737,
+                  "foreground_fraction": 0.09443004429340363
+                },
+                "31": {
+                  "total_mass": 0.016789909452199936,
+                  "foreground_mass": 0.0020593793597072363,
+                  "foreground_fraction": 0.12265577167272568
+                }
+              }
+            },
+            "B · Steer": {
+              "top_background_ig_roughness": 0.6239845156669617,
+              "attention": {
+                "11": {
+                  "total_mass": 0.005180785432457924,
+                  "foreground_mass": 0.0007499305065721273,
+                  "foreground_fraction": 0.14475227892398834
+                },
+                "15": {
+                  "total_mass": 0.015339954756200314,
+                  "foreground_mass": 0.002647045999765396,
+                  "foreground_fraction": 0.17255891859531403
+                },
+                "23": {
+                  "total_mass": 0.03580711781978607,
+                  "foreground_mass": 0.0073231118731200695,
+                  "foreground_fraction": 0.20451553165912628
+                },
+                "27": {
+                  "total_mass": 0.02340294048190117,
+                  "foreground_mass": 0.005155435763299465,
+                  "foreground_fraction": 0.22029007971286774
+                },
+                "31": {
+                  "total_mass": 0.012320450507104397,
+                  "foreground_mass": 0.0031179171055555344,
+                  "foreground_fraction": 0.2530684471130371
+                }
+              }
+            }
+          },
+          "foreground_mask": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
