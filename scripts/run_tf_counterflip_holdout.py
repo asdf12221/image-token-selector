@@ -211,7 +211,7 @@ def summarize(output, kind, manifest):
     if kind == "generate":
         summary["generation"] = {
             k: {
-                "unresolved": sum(r["generation"][k]["terminal_letter"] not in r["letters"]
+                "unresolved": sum(r["generation"][k]["terminal_letter"] not in tuple(r["letters"])
                                   for r in results),
                 "budget_exhausted": sum(not r["generation"][k]["ended_with_eos"] for r in results),
                 "mean_output_tokens": round(float(np.mean([

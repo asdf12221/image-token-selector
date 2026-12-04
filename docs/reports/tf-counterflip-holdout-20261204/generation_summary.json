@@ -1,0 +1,55 @@
+{
+  "mode": "generate",
+  "n": 2439,
+  "baseline": "full_L31",
+  "methods": {
+    "full_L31": {
+      "accuracy_pct": 66.38,
+      "correct": 1619,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "CounterFlip": {
+      "accuracy_pct": 59.37,
+      "correct": 1448,
+      "delta_pp": -7.01,
+      "ci95_pp": [
+        -8.57,
+        -5.45
+      ]
+    },
+    "PreIG_Oracle": {
+      "accuracy_pct": 71.3,
+      "correct": 1739,
+      "delta_pp": 4.92,
+      "ci95_pp": [
+        3.4,
+        6.44
+      ]
+    }
+  },
+  "counterflip_comparisons": {
+    "PreIG_Oracle": {
+      "delta_pp": -11.93,
+      "ci95_pp": [
+        -13.86,
+        -10.13
+      ]
+    }
+  },
+  "generation": {
+    "full_L31": {
+      "unresolved": 28,
+      "budget_exhausted": 0,
+      "mean_output_tokens": 24.65
+    },
+    "CounterFlip": {
+      "unresolved": 238,
+      "budget_exhausted": 0,
+      "mean_output_tokens": 30.49
+    }
+  }
+}
